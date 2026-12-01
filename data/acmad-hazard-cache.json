@@ -1,26 +1,29 @@
 {
   "source": "ACMAD Continental Multi-Hazard & Advisory Bulletin (WMO Regional Climate Centre for Africa)",
-  "product_url": "https://www.acmad.org/products/weather-watch-and-prediction-products/continental-multi-hazard-outlook-2026-11-26/",
-  "pdf_url": "https://www.acmad.org/documents/1733/Continental_Hazard_Outlook_20261126.pdf",
-  "issued_on": "2026-11-26",
+  "product_url": "https://www.acmad.org/products/weather-watch-and-prediction-products/continental-multi-hazard-outlook-2026-11-30/",
+  "pdf_url": "https://www.acmad.org/documents/1736/Continental_Hazard_Outlook_20261130.pdf",
+  "issued_on": "2026-11-30",
   "sections": [
     {
       "hazard": "heavy_rain",
       "title": "Heavy rainfall and strong winds",
-      "valid_from": "2026-11-27",
-      "valid_to": "2026-12-01",
-      "highlight": "Heavy rainfall is expected in Equatorial Guinea, Gabon, Congo, Angola, D.R.C., and Zambia.",
+      "valid_from": null,
+      "valid_to": null,
+      "highlight": "Heavy rainfall is expected in Gabon, Congo, Angola, D.R.C., Zambia, Uganda, Ethiopia, Tanzania, and Madagascar.",
       "sentences": [
         {
-          "text": "Heavy rainfall is expected in Equatorial Guinea, Gabon, Congo, Angola, D.R.C., and Zambia.",
+          "text": "Heavy rainfall is expected in Gabon, Congo, Angola, D.R.C., Zambia, Uganda, Ethiopia, Tanzania, and Madagascar.",
           "level": "watch",
           "countries": [
-            "GNQ",
             "GAB",
             "COG",
             "AGO",
             "COD",
-            "ZMB"
+            "ZMB",
+            "UGA",
+            "ETH",
+            "TZA",
+            "MDG"
           ]
         }
       ]
@@ -28,18 +31,16 @@
     {
       "hazard": "heat_wave",
       "title": "Heat wave",
-      "valid_from": "2026-11-27",
-      "valid_to": "2026-12-01",
-      "highlight": "Moderate heat wave is expected in Ghana, Togo, Benin, and Nigeria.",
+      "valid_from": null,
+      "valid_to": null,
+      "highlight": "Moderate heat wave is expected in Tanzania and Somalia.",
       "sentences": [
         {
-          "text": "Moderate heat wave is expected in Ghana, Togo, Benin, and Nigeria.",
+          "text": "Moderate heat wave is expected in Tanzania and Somalia.",
           "level": "watch",
           "countries": [
-            "GHA",
-            "TGO",
-            "BEN",
-            "NGA"
+            "TZA",
+            "SOM"
           ]
         }
       ]
@@ -47,31 +48,29 @@
     {
       "hazard": "meningitis",
       "title": "Meningitis outbreak",
-      "valid_from": "2026-11-27",
-      "valid_to": "2026-12-03",
-      "highlight": "Emergence of Meningitis cases is very likely and epidemics status possible in Chad Emergence of Meningitis cases is likely in Mauritania, Senegal, Algeria, Mali, Burkina Faso, Ghana, Togo, Benin, Niger, Nigeria, Cameroon, and Sudan.",
+      "valid_from": null,
+      "valid_to": null,
+      "highlight": "Emergence of Meningitis cases is likely in Mauritania, Mali, Burkina Faso, Ghana, Benin, Togo, Niger, Nigeria, Cameroon, Chad and Sudan.",
       "sentences": [
         {
-          "text": "Emergence of Meningitis cases is very likely and epidemics status possible in Chad Emergence of Meningitis cases is likely in Mauritania, Senegal, Algeria, Mali, Burkina Faso, Ghana, Togo, Benin, Niger, Nigeria, Cameroon, and Sudan.",
-          "level": "high",
+          "text": "Emergence of Meningitis cases is likely in Mauritania, Mali, Burkina Faso, Ghana, Benin, Togo, Niger, Nigeria, Cameroon, Chad and Sudan.",
+          "level": "watch",
           "countries": [
-            "TCD",
             "MRT",
-            "SEN",
-            "DZA",
             "MLI",
             "BFA",
             "GHA",
-            "TGO",
             "BEN",
+            "TGO",
             "NER",
             "NGA",
             "CMR",
+            "TCD",
             "SDN"
           ]
         }
       ]
     }
   ],
-  "fetched_at": "2026-11-26T19:38:23.341Z"
+  "fetched_at": "2026-12-01T02:10:34.117Z"
 }
