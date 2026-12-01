@@ -1363,10 +1363,10 @@
       "name": "Mozambique Humanitarian Needs and Response Plan 2026",
       "health_cluster": "Health",
       "health_requirements_usd": 37906706,
-      "health_funding_usd": 9870900,
+      "health_funding_usd": 9872603,
       "plan_requirements_usd": 534342584,
-      "plan_funding_usd": 230634067,
-      "unspecified_funding_usd": 83812699,
+      "plan_funding_usd": 230810067,
+      "unspecified_funding_usd": 83975980,
       "source": "OCHA FTS"
     },
     {
@@ -1378,8 +1378,8 @@
       "health_requirements_usd": 33715660,
       "health_funding_usd": 20069124,
       "plan_requirements_usd": 516399423,
-      "plan_funding_usd": 369592246,
-      "unspecified_funding_usd": 136141862,
+      "plan_funding_usd": 369992247,
+      "unspecified_funding_usd": 136265991,
       "source": "OCHA FTS"
     },
     {
@@ -1402,10 +1402,10 @@
       "name": "République Démocratique du Congo Besoins Humanitaires et Plan de Réponse 2026",
       "health_cluster": "Santé",
       "health_requirements_usd": 236507341,
-      "health_funding_usd": 211811950,
+      "health_funding_usd": 212186688,
       "plan_requirements_usd": 2132641156,
-      "plan_funding_usd": 1122272518,
-      "unspecified_funding_usd": 99212840,
+      "plan_funding_usd": 1121672518,
+      "unspecified_funding_usd": 99364764,
       "source": "OCHA FTS"
     },
     {
@@ -1415,10 +1415,10 @@
       "name": "Mali Besoins Humanitaires et Plan de Réponse 2026",
       "health_cluster": "Santé",
       "health_requirements_usd": 30489234,
-      "health_funding_usd": 9696742,
+      "health_funding_usd": 9699257,
       "plan_requirements_usd": 577866412,
-      "plan_funding_usd": 158376613,
-      "unspecified_funding_usd": 15239279,
+      "plan_funding_usd": 158576613,
+      "unspecified_funding_usd": 15317238,
       "source": "OCHA FTS"
     },
     {
@@ -1428,10 +1428,10 @@
       "name": "South Sudan Humanitarian Needs and Response Plan 2026",
       "health_cluster": "Health",
       "health_requirements_usd": 113653248,
-      "health_funding_usd": 63644048,
+      "health_funding_usd": 64350463,
       "plan_requirements_usd": 1463046056,
-      "plan_funding_usd": 577367770,
-      "unspecified_funding_usd": 50695388,
+      "plan_funding_usd": 577816270,
+      "unspecified_funding_usd": 51292012,
       "source": "OCHA FTS"
     },
     {
@@ -1443,8 +1443,8 @@
       "health_requirements_usd": 36319651,
       "health_funding_usd": 9432059,
       "plan_requirements_usd": 675619589,
-      "plan_funding_usd": 132331832,
-      "unspecified_funding_usd": 11561170,
+      "plan_funding_usd": 132616896,
+      "unspecified_funding_usd": 11585981,
       "source": "OCHA FTS"
     },
     {
@@ -1457,7 +1457,7 @@
       "health_funding_usd": 155353692,
       "plan_requirements_usd": 2866228593,
       "plan_funding_usd": 1444045509,
-      "unspecified_funding_usd": 141544268,
+      "unspecified_funding_usd": 135984268,
       "source": "OCHA FTS"
     },
     {
@@ -1972,7 +1972,7 @@
     "SDN": {
       "ssa_id": 205,
       "ytd": {
-        "attacks": 33,
+        "attacks": 34,
         "deaths": 198,
         "injuries": 330
       },
@@ -1986,7 +1986,7 @@
       "annual": [
         {
           "year": 2026,
-          "attacks": 33,
+          "attacks": 34,
           "deaths": 198,
           "injuries": 330
         },
@@ -2058,6 +2058,11 @@
           "year": 2026,
           "month": "Oct",
           "attacks": 4
+        },
+        {
+          "year": 2026,
+          "month": "Nov",
+          "attacks": 1
         }
       ],
       "period": {
@@ -2107,40 +2112,40 @@
     }
   },
   "fetched_at": {
-    "hapi": "2026-12-01T02:10:34.514Z",
-    "fts": "2026-12-01T02:10:34.514Z",
-    "ssa": "2026-12-01T02:10:34.514Z",
-    "hpc": "2026-12-01T02:10:34.514Z",
-    "who_fts": "2026-12-01T02:10:34.514Z"
+    "hapi": "2026-12-01T19:22:39.189Z",
+    "fts": "2026-12-01T19:22:39.189Z",
+    "ssa": "2026-12-01T19:22:39.189Z",
+    "hpc": "2026-12-01T19:22:39.189Z",
+    "who_fts": "2026-12-01T19:22:39.189Z"
   },
   "status": {
     "hapi": {
       "ok": 20,
       "total": 20,
-      "checked_at": "2026-12-01T02:10:34.514Z"
+      "checked_at": "2026-12-01T19:22:39.189Z"
     },
     "fts": {
       "ok": 12,
       "total": 12,
-      "checked_at": "2026-12-01T02:10:34.514Z"
+      "checked_at": "2026-12-01T19:22:39.189Z"
     },
     "ssa": {
       "ok": 10,
       "total": 10,
-      "checked_at": "2026-12-01T02:10:34.514Z"
+      "checked_at": "2026-12-01T19:22:39.189Z"
     },
     "hpc": {
       "ok": 29,
       "errors": 0,
-      "checked_at": "2026-12-01T02:10:34.514Z"
+      "checked_at": "2026-12-01T19:22:39.189Z"
     },
     "who_fts": {
       "ok": 20,
       "total": 20,
-      "checked_at": "2026-12-01T02:10:34.514Z"
+      "checked_at": "2026-12-01T19:22:39.189Z"
     }
   },
-  "last_attempt_at": "2026-12-01T02:10:34.514Z",
+  "last_attempt_at": "2026-12-01T19:22:39.189Z",
   "hpc": {
     "plans": {
       "1195": {
