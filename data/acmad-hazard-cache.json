@@ -1,18 +1,18 @@
 {
   "source": "ACMAD Continental Multi-Hazard & Advisory Bulletin (WMO Regional Climate Centre for Africa)",
-  "product_url": "https://www.acmad.org/products/weather-watch-and-prediction-products/continental-multi-hazard-outlook-2026-11-30/",
-  "pdf_url": "https://www.acmad.org/documents/1736/Continental_Hazard_Outlook_20261130.pdf",
-  "issued_on": "2026-11-30",
+  "product_url": "https://www.acmad.org/products/weather-watch-and-prediction-products/continental-multi-hazard-outlook-2026-12-03/",
+  "pdf_url": "https://www.acmad.org/documents/1739/Continental_Hazard_Outlook_20261203.pdf",
+  "issued_on": "2026-12-03",
   "sections": [
     {
       "hazard": "heavy_rain",
       "title": "Heavy rainfall and strong winds",
       "valid_from": null,
       "valid_to": null,
-      "highlight": "Heavy rainfall is expected in Gabon, Congo, Angola, D.R.C., Zambia, Uganda, Ethiopia, Tanzania, and Madagascar.",
+      "highlight": "Heavy rainfall is expected in Gabon, Congo, Angola, D.R.C., Zambia, Uganda, Tanzania, Malawi, Mozambique, and Madagascar.",
       "sentences": [
         {
-          "text": "Heavy rainfall is expected in Gabon, Congo, Angola, D.R.C., Zambia, Uganda, Ethiopia, Tanzania, and Madagascar.",
+          "text": "Heavy rainfall is expected in Gabon, Congo, Angola, D.R.C., Zambia, Uganda, Tanzania, Malawi, Mozambique, and Madagascar.",
           "level": "watch",
           "countries": [
             "GAB",
@@ -21,26 +21,10 @@
             "COD",
             "ZMB",
             "UGA",
-            "ETH",
             "TZA",
+            "MWI",
+            "MOZ",
             "MDG"
-          ]
-        }
-      ]
-    },
-    {
-      "hazard": "heat_wave",
-      "title": "Heat wave",
-      "valid_from": null,
-      "valid_to": null,
-      "highlight": "Moderate heat wave is expected in Tanzania and Somalia.",
-      "sentences": [
-        {
-          "text": "Moderate heat wave is expected in Tanzania and Somalia.",
-          "level": "watch",
-          "countries": [
-            "TZA",
-            "SOM"
           ]
         }
       ]
@@ -50,16 +34,14 @@
       "title": "Meningitis outbreak",
       "valid_from": null,
       "valid_to": null,
-      "highlight": "Emergence of Meningitis cases is likely in Mauritania, Mali, Burkina Faso, Ghana, Benin, Togo, Niger, Nigeria, Cameroon, Chad and Sudan.",
+      "highlight": "Emergence of Meningitis cases is likely in Mali, Burkina Faso, Benin, Togo, Niger, Nigeria, Cameroon, Chad and Sudan.",
       "sentences": [
         {
-          "text": "Emergence of Meningitis cases is likely in Mauritania, Mali, Burkina Faso, Ghana, Benin, Togo, Niger, Nigeria, Cameroon, Chad and Sudan.",
+          "text": "Emergence of Meningitis cases is likely in Mali, Burkina Faso, Benin, Togo, Niger, Nigeria, Cameroon, Chad and Sudan.",
           "level": "watch",
           "countries": [
-            "MRT",
             "MLI",
             "BFA",
-            "GHA",
             "BEN",
             "TGO",
             "NER",
@@ -72,5 +54,5 @@
       ]
     }
   ],
-  "fetched_at": "2026-12-01T02:10:34.117Z"
+  "fetched_at": "2026-12-04T09:44:39.363Z"
 }
