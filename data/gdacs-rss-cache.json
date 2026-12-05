@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-12-04T19:06:29.153Z",
+  "saved_at": "2026-12-05T01:49:17.968Z",
   "items": [
     {
       "title": "Green flood alert in Indonesia",
@@ -14,6 +14,34 @@
       "contentSnippet": "On 07/12/2026, a flood started in Indonesia, lasting until 09/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
       "guid": "FL1104310",
       "isoDate": "2026-12-02T07:31:12.000Z"
+    },
+    {
+      "title": "Green earthquake (Magnitude 6.4M, Depth:575.302km) in Fiji Islands Region 04/12/2026 22:15 UTC, No people affected in 100km.",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581057",
+      "pubDate": "Fri, 04 Dec 2026 22:35:26 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": "https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1750761_1.png"
+      },
+      "content": "On 12/4/2026 10:15:57 PM, an earthquake occurred in Fiji Islands Region potentially affecting No people affected in 100km. The earthquake had Magnitude 6.4M, Depth:575.302km.",
+      "contentSnippet": "On 12/4/2026 10:15:57 PM, an earthquake occurred in Fiji Islands Region potentially affecting No people affected in 100km. The earthquake had Magnitude 6.4M, Depth:575.302km.",
+      "guid": "EQ1581057",
+      "isoDate": "2026-12-04T22:35:26.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034241",
+      "pubDate": "Sat, 05 Dec 2026 00:02:26 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 04/12/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "contentSnippet": "On 04/12/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "guid": "WF1034241",
+      "isoDate": "2026-12-05T00:02:26.000Z"
     },
     {
       "title": "Green forest fire notification in South Sudan",
@@ -78,10 +106,10 @@
       "enclosure": {
         "type": "image/png",
         "length": "1",
-        "url": "https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/tc/1001353/1001353_9_tn.png"
+        "url": "https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/tc/1001353/1001353_11_tn.png"
       },
-      "content": "From 03/12/2026 to 04/12/2026, a Tropical Cyclone (maximum wind speed of 232 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).",
-      "contentSnippet": "From 03/12/2026 to 04/12/2026, a Tropical Cyclone (maximum wind speed of 232 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).",
+      "content": "From 03/12/2026 to 05/12/2026, a Tropical Cyclone (maximum wind speed of 222 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).",
+      "contentSnippet": "From 03/12/2026 to 05/12/2026, a Tropical Cyclone (maximum wind speed of 222 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).",
       "guid": "TC1001353",
       "isoDate": "2026-12-04T08:05:09.000Z"
     },
@@ -184,18 +212,60 @@
       "isoDate": "2026-12-03T12:02:34.000Z"
     },
     {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034198",
-      "pubDate": "Wed, 02 Dec 2026 16:00:12 GMT",
+      "title": "Green forest fire notification in Ghana",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034239",
+      "pubDate": "Sat, 05 Dec 2026 00:04:15 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
         "url": ""
       },
-      "content": "On 01/12/2026, a forest fire started in Australia,  until 03/12/2026.",
-      "contentSnippet": "On 01/12/2026, a forest fire started in Australia,  until 03/12/2026.",
-      "guid": "WF1034198",
-      "isoDate": "2026-12-02T16:00:12.000Z"
+      "content": "On 02/12/2026, a forest fire started in Ghana,  until 04/12/2026.",
+      "contentSnippet": "On 02/12/2026, a forest fire started in Ghana,  until 04/12/2026.",
+      "guid": "WF1034239",
+      "isoDate": "2026-12-05T00:04:15.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Central African Republic",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034240",
+      "pubDate": "Sat, 05 Dec 2026 00:04:58 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 01/12/2026, a forest fire started in Central African Republic,  until 04/12/2026.",
+      "contentSnippet": "On 01/12/2026, a forest fire started in Central African Republic,  until 04/12/2026.",
+      "guid": "WF1034240",
+      "isoDate": "2026-12-05T00:04:58.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034234",
+      "pubDate": "Fri, 04 Dec 2026 20:04:24 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 01/12/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "contentSnippet": "On 01/12/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "guid": "WF1034234",
+      "isoDate": "2026-12-04T20:04:24.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034235",
+      "pubDate": "Fri, 04 Dec 2026 16:04:30 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 01/12/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "contentSnippet": "On 01/12/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "guid": "WF1034235",
+      "isoDate": "2026-12-04T16:04:30.000Z"
     },
     {
       "title": "Green forest fire notification in Australia",
@@ -210,6 +280,20 @@
       "contentSnippet": "On 01/12/2026, a forest fire started in Australia,  until 04/12/2026.",
       "guid": "WF1034229",
       "isoDate": "2026-12-04T08:05:00.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034197",
+      "pubDate": "Wed, 02 Dec 2026 16:01:00 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 01/12/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "contentSnippet": "On 01/12/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "guid": "WF1034197",
+      "isoDate": "2026-12-02T16:01:00.000Z"
     },
     {
       "title": "Green forest fire notification in Chad",
@@ -227,101 +311,17 @@
     },
     {
       "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034197",
-      "pubDate": "Wed, 02 Dec 2026 16:01:00 GMT",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034198",
+      "pubDate": "Wed, 02 Dec 2026 16:00:12 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
         "url": ""
       },
-      "content": "On 01/12/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "contentSnippet": "On 01/12/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "guid": "WF1034197",
-      "isoDate": "2026-12-02T16:01:00.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034234",
-      "pubDate": "Fri, 04 Dec 2026 16:05:34 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 01/12/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "contentSnippet": "On 01/12/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "guid": "WF1034234",
-      "isoDate": "2026-12-04T16:05:34.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034235",
-      "pubDate": "Fri, 04 Dec 2026 16:04:30 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 01/12/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "contentSnippet": "On 01/12/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "guid": "WF1034235",
-      "isoDate": "2026-12-04T16:04:30.000Z"
-    },
-    {
-      "title": "Green earthquake (Magnitude 6.8M, Depth:138.61km) in Mexico 30/11/2026 13:36 UTC, 1.5 million in MMI V.",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580128",
-      "pubDate": "Mon, 30 Nov 2026 13:46:55 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": "https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1749757_1.png"
-      },
-      "content": "On 11/30/2026 1:36:01 PM, an earthquake occurred in Mexico potentially affecting 1.5 million in MMI V. The earthquake had Magnitude 6.8M, Depth:138.61km.",
-      "contentSnippet": "On 11/30/2026 1:36:01 PM, an earthquake occurred in Mexico potentially affecting 1.5 million in MMI V. The earthquake had Magnitude 6.8M, Depth:138.61km.",
-      "guid": "EQ1580128",
-      "isoDate": "2026-11-30T13:46:55.000Z"
-    },
-    {
-      "title": "Green earthquake (Magnitude 5.6M, Depth:10km) in Rat Islands, Aleutian Islands 30/11/2026 03:35 UTC, [unknown].",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580032",
-      "pubDate": "Mon, 30 Nov 2026 03:44:59 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": "https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1749573_1.png"
-      },
-      "content": "On 11/30/2026 3:35:07 AM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting [unknown]. The earthquake had Magnitude 5.6M, Depth:10km.",
-      "contentSnippet": "On 11/30/2026 3:35:07 AM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting [unknown]. The earthquake had Magnitude 5.6M, Depth:10km.",
-      "guid": "EQ1580032",
-      "isoDate": "2026-11-30T03:44:59.000Z"
-    },
-    {
-      "title": "Green earthquake (Magnitude 6M, Depth:10km) in Rat Islands, Aleutian Islands 30/11/2026 03:12 UTC, [unknown].",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580031",
-      "pubDate": "Mon, 30 Nov 2026 03:41:01 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": "https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1749574_1.png"
-      },
-      "content": "On 11/30/2026 3:12:50 AM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting [unknown]. The earthquake had Magnitude 6M, Depth:10km.",
-      "contentSnippet": "On 11/30/2026 3:12:50 AM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting [unknown]. The earthquake had Magnitude 6M, Depth:10km.",
-      "guid": "EQ1580031",
-      "isoDate": "2026-11-30T03:41:01.000Z"
-    },
-    {
-      "title": "Green earthquake (Magnitude 7.4M, Depth:10km) in United States 30/11/2026 03:07 UTC, Few people affected in MMI IV.",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580027",
-      "pubDate": "Mon, 30 Nov 2026 03:18:30 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": "https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1749564_1.png"
-      },
-      "content": "On 11/30/2026 3:07:41 AM, an earthquake occurred in United States potentially affecting Few people affected in MMI IV. The earthquake had Magnitude 7.4M, Depth:10km.",
-      "contentSnippet": "On 11/30/2026 3:07:41 AM, an earthquake occurred in United States potentially affecting Few people affected in MMI IV. The earthquake had Magnitude 7.4M, Depth:10km.",
-      "guid": "EQ1580027",
-      "isoDate": "2026-11-30T03:18:30.000Z"
+      "content": "On 01/12/2026, a forest fire started in Australia,  until 03/12/2026.",
+      "contentSnippet": "On 01/12/2026, a forest fire started in Australia,  until 03/12/2026.",
+      "guid": "WF1034198",
+      "isoDate": "2026-12-02T16:00:12.000Z"
     },
     {
       "title": "Green flood alert in Mexico",
@@ -338,18 +338,18 @@
       "isoDate": "2026-12-04T08:17:46.000Z"
     },
     {
-      "title": "Green forest fire notification in Burkina Faso",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034194",
-      "pubDate": "Thu, 03 Dec 2026 00:00:55 GMT",
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034167",
+      "pubDate": "Mon, 30 Nov 2026 20:00:28 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
         "url": ""
       },
-      "content": "On 30/11/2026, a forest fire started in Burkina Faso,  until 03/12/2026.",
-      "contentSnippet": "On 30/11/2026, a forest fire started in Burkina Faso,  until 03/12/2026.",
-      "guid": "WF1034194",
-      "isoDate": "2026-12-03T00:00:55.000Z"
+      "content": "On 30/11/2026, a forest fire started in Australia,  until 02/12/2026.",
+      "contentSnippet": "On 30/11/2026, a forest fire started in Australia,  until 02/12/2026.",
+      "guid": "WF1034167",
+      "isoDate": "2026-11-30T20:00:28.000Z"
     },
     {
       "title": "Green forest fire notification in Nigeria",
@@ -366,18 +366,74 @@
       "isoDate": "2026-12-03T12:05:48.000Z"
     },
     {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034193",
-      "pubDate": "Wed, 02 Dec 2026 08:02:28 GMT",
+      "title": "Green forest fire notification in Burkina Faso",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034194",
+      "pubDate": "Thu, 03 Dec 2026 00:00:55 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
         "url": ""
       },
-      "content": "On 30/11/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "contentSnippet": "On 30/11/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "guid": "WF1034193",
-      "isoDate": "2026-12-02T08:02:28.000Z"
+      "content": "On 30/11/2026, a forest fire started in Burkina Faso,  until 03/12/2026.",
+      "contentSnippet": "On 30/11/2026, a forest fire started in Burkina Faso,  until 03/12/2026.",
+      "guid": "WF1034194",
+      "isoDate": "2026-12-03T00:00:55.000Z"
+    },
+    {
+      "title": "Green forest fire notification in China",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034175",
+      "pubDate": "Tue, 01 Dec 2026 08:01:14 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 30/11/2026, a forest fire started in China,  until 01/12/2026.",
+      "contentSnippet": "On 30/11/2026, a forest fire started in China,  until 01/12/2026.",
+      "guid": "WF1034175",
+      "isoDate": "2026-12-01T08:01:14.000Z"
+    },
+    {
+      "title": "Green forest fire notification in China",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034177",
+      "pubDate": "Sat, 05 Dec 2026 00:06:13 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 30/11/2026, a forest fire started in China,  until 01/12/2026.",
+      "contentSnippet": "On 30/11/2026, a forest fire started in China,  until 01/12/2026.",
+      "guid": "WF1034177",
+      "isoDate": "2026-12-05T00:06:13.000Z"
+    },
+    {
+      "title": "Green forest fire notification in China",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034178",
+      "pubDate": "Sat, 05 Dec 2026 00:06:38 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 30/11/2026, a forest fire started in China,  until 01/12/2026.",
+      "contentSnippet": "On 30/11/2026, a forest fire started in China,  until 01/12/2026.",
+      "guid": "WF1034178",
+      "isoDate": "2026-12-05T00:06:38.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034179",
+      "pubDate": "Tue, 01 Dec 2026 12:02:58 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 30/11/2026, a forest fire started in Australia,  until 01/12/2026.",
+      "contentSnippet": "On 30/11/2026, a forest fire started in Australia,  until 01/12/2026.",
+      "guid": "WF1034179",
+      "isoDate": "2026-12-01T12:02:58.000Z"
     },
     {
       "title": "Green forest fire notification in Australia",
@@ -392,6 +448,20 @@
       "contentSnippet": "On 30/11/2026, a forest fire started in Australia,  until 04/12/2026.",
       "guid": "WF1034180",
       "isoDate": "2026-12-01T20:03:45.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034193",
+      "pubDate": "Wed, 02 Dec 2026 08:02:28 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 30/11/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "contentSnippet": "On 30/11/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "guid": "WF1034193",
+      "isoDate": "2026-12-02T08:02:28.000Z"
     },
     {
       "title": "Green forest fire notification in Australia",
@@ -422,76 +492,6 @@
       "isoDate": "2026-12-04T04:09:49.000Z"
     },
     {
-      "title": "Green forest fire notification in China",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034175",
-      "pubDate": "Tue, 01 Dec 2026 08:01:14 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 30/11/2026, a forest fire started in China,  until 01/12/2026.",
-      "contentSnippet": "On 30/11/2026, a forest fire started in China,  until 01/12/2026.",
-      "guid": "WF1034175",
-      "isoDate": "2026-12-01T08:01:14.000Z"
-    },
-    {
-      "title": "Green forest fire notification in China",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034177",
-      "pubDate": "Fri, 04 Dec 2026 16:08:32 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 30/11/2026, a forest fire started in China,  until 01/12/2026.",
-      "contentSnippet": "On 30/11/2026, a forest fire started in China,  until 01/12/2026.",
-      "guid": "WF1034177",
-      "isoDate": "2026-12-04T16:08:32.000Z"
-    },
-    {
-      "title": "Green forest fire notification in China",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034178",
-      "pubDate": "Fri, 04 Dec 2026 16:06:59 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 30/11/2026, a forest fire started in China,  until 01/12/2026.",
-      "contentSnippet": "On 30/11/2026, a forest fire started in China,  until 01/12/2026.",
-      "guid": "WF1034178",
-      "isoDate": "2026-12-04T16:06:59.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034179",
-      "pubDate": "Tue, 01 Dec 2026 12:02:58 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 30/11/2026, a forest fire started in Australia,  until 01/12/2026.",
-      "contentSnippet": "On 30/11/2026, a forest fire started in Australia,  until 01/12/2026.",
-      "guid": "WF1034179",
-      "isoDate": "2026-12-01T12:02:58.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034167",
-      "pubDate": "Mon, 30 Nov 2026 20:00:28 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 30/11/2026, a forest fire started in Australia,  until 02/12/2026.",
-      "contentSnippet": "On 30/11/2026, a forest fire started in Australia,  until 02/12/2026.",
-      "guid": "WF1034167",
-      "isoDate": "2026-11-30T20:00:28.000Z"
-    },
-    {
       "title": "Green flood alert in Lebanon",
       "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104308",
       "pubDate": "Tue, 01 Dec 2026 08:44:12 GMT",
@@ -518,6 +518,34 @@
       "contentSnippet": "On 29/11/2026, a flood started in Philippines, lasting until 01/12/2026 (last update). The flood caused 0 deaths and 138 displaced .",
       "guid": "FL1104312",
       "isoDate": "2026-12-02T08:20:39.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034160",
+      "pubDate": "Mon, 30 Nov 2026 20:02:21 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 29/11/2026, a forest fire started in Australia,  until 03/12/2026.",
+      "contentSnippet": "On 29/11/2026, a forest fire started in Australia,  until 03/12/2026.",
+      "guid": "WF1034160",
+      "isoDate": "2026-11-30T20:02:21.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034215",
+      "pubDate": "Sat, 05 Dec 2026 00:10:51 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 29/11/2026, a forest fire started in Australia,  until 03/12/2026.",
+      "contentSnippet": "On 29/11/2026, a forest fire started in Australia,  until 03/12/2026.",
+      "guid": "WF1034215",
+      "isoDate": "2026-12-05T00:10:51.000Z"
     },
     {
       "title": "Green forest fire notification in Australia",
@@ -563,20 +591,6 @@
     },
     {
       "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034142",
-      "pubDate": "Sun, 29 Nov 2026 20:00:24 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 29/11/2026, a forest fire started in Australia,  until 30/11/2026.",
-      "contentSnippet": "On 29/11/2026, a forest fire started in Australia,  until 30/11/2026.",
-      "guid": "WF1034142",
-      "isoDate": "2026-11-29T20:00:24.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Australia",
       "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034220",
       "pubDate": "Thu, 03 Dec 2026 20:27:07 GMT",
       "enclosure": {
@@ -588,34 +602,6 @@
       "contentSnippet": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
       "guid": "WF1034220",
       "isoDate": "2026-12-03T20:27:07.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034231",
-      "pubDate": "Fri, 04 Dec 2026 08:08:43 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "contentSnippet": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "guid": "WF1034231",
-      "isoDate": "2026-12-04T08:08:43.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034232",
-      "pubDate": "Fri, 04 Dec 2026 08:09:39 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "contentSnippet": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "guid": "WF1034232",
-      "isoDate": "2026-12-04T08:09:39.000Z"
     },
     {
       "title": "Green forest fire notification in Australia",
@@ -647,8 +633,8 @@
     },
     {
       "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034181",
-      "pubDate": "Tue, 01 Dec 2026 20:05:02 GMT",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034231",
+      "pubDate": "Fri, 04 Dec 2026 08:08:43 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
@@ -656,13 +642,13 @@
       },
       "content": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
       "contentSnippet": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "guid": "WF1034181",
-      "isoDate": "2026-12-01T20:05:02.000Z"
+      "guid": "WF1034231",
+      "isoDate": "2026-12-04T08:08:43.000Z"
     },
     {
       "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034156",
-      "pubDate": "Mon, 30 Nov 2026 08:00:17 GMT",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034232",
+      "pubDate": "Fri, 04 Dec 2026 08:09:39 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
@@ -670,64 +656,8 @@
       },
       "content": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
       "contentSnippet": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "guid": "WF1034156",
-      "isoDate": "2026-11-30T08:00:17.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034199",
-      "pubDate": "Wed, 02 Dec 2026 16:03:19 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "contentSnippet": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "guid": "WF1034199",
-      "isoDate": "2026-12-02T16:03:19.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034200",
-      "pubDate": "Fri, 04 Dec 2026 08:10:59 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "contentSnippet": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "guid": "WF1034200",
-      "isoDate": "2026-12-04T08:10:59.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034215",
-      "pubDate": "Fri, 04 Dec 2026 16:08:47 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 29/11/2026, a forest fire started in Australia,  until 03/12/2026.",
-      "contentSnippet": "On 29/11/2026, a forest fire started in Australia,  until 03/12/2026.",
-      "guid": "WF1034215",
-      "isoDate": "2026-12-04T16:08:47.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034160",
-      "pubDate": "Mon, 30 Nov 2026 20:02:21 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 29/11/2026, a forest fire started in Australia,  until 03/12/2026.",
-      "contentSnippet": "On 29/11/2026, a forest fire started in Australia,  until 03/12/2026.",
-      "guid": "WF1034160",
-      "isoDate": "2026-11-30T20:02:21.000Z"
+      "guid": "WF1034232",
+      "isoDate": "2026-12-04T08:09:39.000Z"
     },
     {
       "title": "Green forest fire notification in Australia",
@@ -759,8 +689,64 @@
     },
     {
       "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034236",
-      "pubDate": "Fri, 04 Dec 2026 16:12:48 GMT",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034181",
+      "pubDate": "Tue, 01 Dec 2026 20:05:02 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "contentSnippet": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "guid": "WF1034181",
+      "isoDate": "2026-12-01T20:05:02.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034199",
+      "pubDate": "Wed, 02 Dec 2026 16:03:19 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "contentSnippet": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "guid": "WF1034199",
+      "isoDate": "2026-12-02T16:03:19.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034200",
+      "pubDate": "Fri, 04 Dec 2026 08:10:59 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "contentSnippet": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "guid": "WF1034200",
+      "isoDate": "2026-12-04T08:10:59.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034156",
+      "pubDate": "Mon, 30 Nov 2026 08:00:17 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "contentSnippet": "On 29/11/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "guid": "WF1034156",
+      "isoDate": "2026-11-30T08:00:17.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034143",
+      "pubDate": "Sun, 29 Nov 2026 20:00:51 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
@@ -768,36 +754,8 @@
       },
       "content": "On 28/11/2026, a forest fire started in Australia,  until 04/12/2026.",
       "contentSnippet": "On 28/11/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "guid": "WF1034236",
-      "isoDate": "2026-12-04T16:12:48.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034161",
-      "pubDate": "Mon, 30 Nov 2026 12:04:45 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 28/11/2026, a forest fire started in Australia,  until 03/12/2026.",
-      "contentSnippet": "On 28/11/2026, a forest fire started in Australia,  until 03/12/2026.",
-      "guid": "WF1034161",
-      "isoDate": "2026-11-30T12:04:45.000Z"
-    },
-    {
-      "title": "Green forest fire notification in South Africa",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034188",
-      "pubDate": "Wed, 02 Dec 2026 04:11:42 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 28/11/2026, a forest fire started in South Africa,  until 03/12/2026.",
-      "contentSnippet": "On 28/11/2026, a forest fire started in South Africa,  until 03/12/2026.",
-      "guid": "WF1034188",
-      "isoDate": "2026-12-02T04:11:42.000Z"
+      "guid": "WF1034143",
+      "isoDate": "2026-11-29T20:00:51.000Z"
     },
     {
       "title": "Green forest fire notification in Central African Republic, Chad",
@@ -815,50 +773,8 @@
     },
     {
       "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034157",
-      "pubDate": "Mon, 30 Nov 2026 08:01:27 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 28/11/2026, a forest fire started in Australia,  until 03/12/2026.",
-      "contentSnippet": "On 28/11/2026, a forest fire started in Australia,  until 03/12/2026.",
-      "guid": "WF1034157",
-      "isoDate": "2026-11-30T08:01:27.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Côte d'Ivoire",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034221",
-      "pubDate": "Fri, 04 Dec 2026 16:13:39 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 28/11/2026, a forest fire started in Côte d'Ivoire,  until 03/12/2026.",
-      "contentSnippet": "On 28/11/2026, a forest fire started in Côte d'Ivoire,  until 03/12/2026.",
-      "guid": "WF1034221",
-      "isoDate": "2026-12-04T16:13:39.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Ghana",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034227",
-      "pubDate": "Fri, 04 Dec 2026 16:13:11 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 28/11/2026, a forest fire started in Ghana,  until 03/12/2026.",
-      "contentSnippet": "On 28/11/2026, a forest fire started in Ghana,  until 03/12/2026.",
-      "guid": "WF1034227",
-      "isoDate": "2026-12-04T16:13:11.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034143",
-      "pubDate": "Sun, 29 Nov 2026 20:00:51 GMT",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034207",
+      "pubDate": "Wed, 02 Dec 2026 20:14:38 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
@@ -866,8 +782,22 @@
       },
       "content": "On 28/11/2026, a forest fire started in Australia,  until 04/12/2026.",
       "contentSnippet": "On 28/11/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "guid": "WF1034143",
-      "isoDate": "2026-11-29T20:00:51.000Z"
+      "guid": "WF1034207",
+      "isoDate": "2026-12-02T20:14:38.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034208",
+      "pubDate": "Wed, 02 Dec 2026 20:15:41 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 28/11/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "contentSnippet": "On 28/11/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "guid": "WF1034208",
+      "isoDate": "2026-12-02T20:15:41.000Z"
     },
     {
       "title": "Green forest fire notification in Australia",
@@ -912,23 +842,23 @@
       "isoDate": "2026-12-04T12:34:58.000Z"
     },
     {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034207",
-      "pubDate": "Wed, 02 Dec 2026 20:14:38 GMT",
+      "title": "Green forest fire notification in South Africa",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034188",
+      "pubDate": "Wed, 02 Dec 2026 04:11:42 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
         "url": ""
       },
-      "content": "On 28/11/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "contentSnippet": "On 28/11/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "guid": "WF1034207",
-      "isoDate": "2026-12-02T20:14:38.000Z"
+      "content": "On 28/11/2026, a forest fire started in South Africa,  until 03/12/2026.",
+      "contentSnippet": "On 28/11/2026, a forest fire started in South Africa,  until 03/12/2026.",
+      "guid": "WF1034188",
+      "isoDate": "2026-12-02T04:11:42.000Z"
     },
     {
       "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034208",
-      "pubDate": "Wed, 02 Dec 2026 20:15:41 GMT",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034236",
+      "pubDate": "Fri, 04 Dec 2026 16:12:48 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
@@ -936,8 +866,22 @@
       },
       "content": "On 28/11/2026, a forest fire started in Australia,  until 04/12/2026.",
       "contentSnippet": "On 28/11/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "guid": "WF1034208",
-      "isoDate": "2026-12-02T20:15:41.000Z"
+      "guid": "WF1034236",
+      "isoDate": "2026-12-04T16:12:48.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Côte d'Ivoire",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034221",
+      "pubDate": "Fri, 04 Dec 2026 16:13:39 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 28/11/2026, a forest fire started in Côte d'Ivoire,  until 04/12/2026.",
+      "contentSnippet": "On 28/11/2026, a forest fire started in Côte d'Ivoire,  until 04/12/2026.",
+      "guid": "WF1034221",
+      "isoDate": "2026-12-04T16:13:39.000Z"
     },
     {
       "title": "Green forest fire notification in Australia",
@@ -954,9 +898,65 @@
       "isoDate": "2026-12-03T20:40:00.000Z"
     },
     {
+      "title": "Green forest fire notification in Guyana",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034242",
+      "pubDate": "Sat, 05 Dec 2026 00:12:28 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 28/11/2026, a forest fire started in Guyana,  until 04/12/2026.",
+      "contentSnippet": "On 28/11/2026, a forest fire started in Guyana,  until 04/12/2026.",
+      "guid": "WF1034242",
+      "isoDate": "2026-12-05T00:12:28.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Ghana",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034227",
+      "pubDate": "Sat, 05 Dec 2026 00:13:21 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 28/11/2026, a forest fire started in Ghana,  until 03/12/2026.",
+      "contentSnippet": "On 28/11/2026, a forest fire started in Ghana,  until 03/12/2026.",
+      "guid": "WF1034227",
+      "isoDate": "2026-12-05T00:13:21.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034161",
+      "pubDate": "Mon, 30 Nov 2026 12:04:45 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 28/11/2026, a forest fire started in Australia,  until 03/12/2026.",
+      "contentSnippet": "On 28/11/2026, a forest fire started in Australia,  until 03/12/2026.",
+      "guid": "WF1034161",
+      "isoDate": "2026-11-30T12:04:45.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034157",
+      "pubDate": "Mon, 30 Nov 2026 08:01:27 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 28/11/2026, a forest fire started in Australia,  until 03/12/2026.",
+      "contentSnippet": "On 28/11/2026, a forest fire started in Australia,  until 03/12/2026.",
+      "guid": "WF1034157",
+      "isoDate": "2026-11-30T08:01:27.000Z"
+    },
+    {
       "title": "Green forest fire notification in South Sudan",
       "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034187",
-      "pubDate": "Fri, 04 Dec 2026 16:12:23 GMT",
+      "pubDate": "Sat, 05 Dec 2026 00:11:52 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
@@ -965,12 +965,12 @@
       "content": "On 28/11/2026, a forest fire started in South Sudan,  until 01/12/2026.",
       "contentSnippet": "On 28/11/2026, a forest fire started in South Sudan,  until 01/12/2026.",
       "guid": "WF1034187",
-      "isoDate": "2026-12-04T16:12:23.000Z"
+      "isoDate": "2026-12-05T00:11:52.000Z"
     },
     {
       "title": "Green forest fire notification in South Sudan",
       "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034190",
-      "pubDate": "Fri, 04 Dec 2026 16:11:58 GMT",
+      "pubDate": "Sat, 05 Dec 2026 00:13:09 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
@@ -979,7 +979,7 @@
       "content": "On 28/11/2026, a forest fire started in South Sudan,  until 01/12/2026.",
       "contentSnippet": "On 28/11/2026, a forest fire started in South Sudan,  until 01/12/2026.",
       "guid": "WF1034190",
-      "isoDate": "2026-12-04T16:11:58.000Z"
+      "isoDate": "2026-12-05T00:13:09.000Z"
     },
     {
       "title": "Green forest fire notification in Australia",
@@ -996,20 +996,6 @@
       "isoDate": "2026-11-30T08:00:53.000Z"
     },
     {
-      "title": "Green flood alert in Vietnam",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104306",
-      "pubDate": "Mon, 30 Nov 2026 06:58:02 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": "https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/fl/dfo2026_1104306.png"
-      },
-      "content": "On 27/11/2026, a flood started in Vietnam, lasting until 30/11/2026 (last update). The flood caused 0 deaths and 935 displaced .",
-      "contentSnippet": "On 27/11/2026, a flood started in Vietnam, lasting until 30/11/2026 (last update). The flood caused 0 deaths and 935 displaced .",
-      "guid": "FL1104306",
-      "isoDate": "2026-11-30T06:58:02.000Z"
-    },
-    {
       "title": "Green flood alert in Paraguay",
       "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104311",
       "pubDate": "Wed, 02 Dec 2026 08:19:22 GMT",
@@ -1022,62 +1008,6 @@
       "contentSnippet": "On 27/11/2026, a flood started in Paraguay, lasting until 03/12/2026 (last update). The flood caused 0 deaths and 4 displaced .",
       "guid": "FL1104311",
       "isoDate": "2026-12-02T08:19:22.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Ghana",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034223",
-      "pubDate": "Fri, 04 Dec 2026 16:14:39 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 27/11/2026, a forest fire started in Ghana,  until 03/12/2026.",
-      "contentSnippet": "On 27/11/2026, a forest fire started in Ghana,  until 03/12/2026.",
-      "guid": "WF1034223",
-      "isoDate": "2026-12-04T16:14:39.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034224",
-      "pubDate": "Thu, 03 Dec 2026 20:49:33 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 27/11/2026, a forest fire started in Australia,  until 03/12/2026.",
-      "contentSnippet": "On 27/11/2026, a forest fire started in Australia,  until 03/12/2026.",
-      "guid": "WF1034224",
-      "isoDate": "2026-12-03T20:49:33.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Central African Republic",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034150",
-      "pubDate": "Mon, 30 Nov 2026 08:02:07 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 27/11/2026, a forest fire started in Central African Republic,  until 02/12/2026.",
-      "contentSnippet": "On 27/11/2026, a forest fire started in Central African Republic,  until 02/12/2026.",
-      "guid": "WF1034150",
-      "isoDate": "2026-11-30T08:02:07.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034202",
-      "pubDate": "Wed, 02 Dec 2026 16:08:27 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 27/11/2026, a forest fire started in Australia,  until 03/12/2026.",
-      "contentSnippet": "On 27/11/2026, a forest fire started in Australia,  until 03/12/2026.",
-      "guid": "WF1034202",
-      "isoDate": "2026-12-02T16:08:27.000Z"
     },
     {
       "title": "Green forest fire notification in Australia",
@@ -1108,6 +1038,20 @@
       "isoDate": "2026-12-03T08:06:06.000Z"
     },
     {
+      "title": "Green forest fire notification in Chad",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034191",
+      "pubDate": "Sat, 05 Dec 2026 00:14:54 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 27/11/2026, a forest fire started in Chad,  until 01/12/2026.",
+      "contentSnippet": "On 27/11/2026, a forest fire started in Chad,  until 01/12/2026.",
+      "guid": "WF1034191",
+      "isoDate": "2026-12-05T00:14:54.000Z"
+    },
+    {
       "title": "Green forest fire notification in Brazil",
       "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034158",
       "pubDate": "Mon, 30 Nov 2026 00:03:01 GMT",
@@ -1122,23 +1066,51 @@
       "isoDate": "2026-11-30T00:03:01.000Z"
     },
     {
-      "title": "Green forest fire notification in Chad",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034191",
-      "pubDate": "Fri, 04 Dec 2026 16:13:46 GMT",
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034202",
+      "pubDate": "Wed, 02 Dec 2026 16:08:27 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
         "url": ""
       },
-      "content": "On 27/11/2026, a forest fire started in Chad,  until 01/12/2026.",
-      "contentSnippet": "On 27/11/2026, a forest fire started in Chad,  until 01/12/2026.",
-      "guid": "WF1034191",
-      "isoDate": "2026-12-04T16:13:46.000Z"
+      "content": "On 27/11/2026, a forest fire started in Australia,  until 03/12/2026.",
+      "contentSnippet": "On 27/11/2026, a forest fire started in Australia,  until 03/12/2026.",
+      "guid": "WF1034202",
+      "isoDate": "2026-12-02T16:08:27.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Ghana",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034223",
+      "pubDate": "Sat, 05 Dec 2026 00:14:06 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 27/11/2026, a forest fire started in Ghana,  until 03/12/2026.",
+      "contentSnippet": "On 27/11/2026, a forest fire started in Ghana,  until 03/12/2026.",
+      "guid": "WF1034223",
+      "isoDate": "2026-12-05T00:14:06.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034224",
+      "pubDate": "Thu, 03 Dec 2026 20:49:33 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 27/11/2026, a forest fire started in Australia,  until 03/12/2026.",
+      "contentSnippet": "On 27/11/2026, a forest fire started in Australia,  until 03/12/2026.",
+      "guid": "WF1034224",
+      "isoDate": "2026-12-03T20:49:33.000Z"
     },
     {
       "title": "Green forest fire notification in Australia",
       "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034201",
-      "pubDate": "Fri, 04 Dec 2026 16:15:21 GMT",
+      "pubDate": "Sat, 05 Dec 2026 00:14:29 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
@@ -1147,7 +1119,21 @@
       "content": "On 27/11/2026, a forest fire started in Australia,  until 02/12/2026.",
       "contentSnippet": "On 27/11/2026, a forest fire started in Australia,  until 02/12/2026.",
       "guid": "WF1034201",
-      "isoDate": "2026-12-04T16:15:21.000Z"
+      "isoDate": "2026-12-05T00:14:29.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Central African Republic",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034150",
+      "pubDate": "Mon, 30 Nov 2026 08:02:07 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 27/11/2026, a forest fire started in Central African Republic,  until 02/12/2026.",
+      "contentSnippet": "On 27/11/2026, a forest fire started in Central African Republic,  until 02/12/2026.",
+      "guid": "WF1034150",
+      "isoDate": "2026-11-30T08:02:07.000Z"
     },
     {
       "title": "Green flood alert in Argentina",
@@ -1162,34 +1148,6 @@
       "contentSnippet": "On 26/11/2026, a flood started in Argentina, lasting until 03/12/2026 (last update). The flood caused 0 deaths and 1 displaced .",
       "guid": "FL1104305",
       "isoDate": "2026-11-29T09:07:43.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Brazil",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034228",
-      "pubDate": "Fri, 04 Dec 2026 00:14:46 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 26/11/2026, a forest fire started in Brazil,  until 03/12/2026.",
-      "contentSnippet": "On 26/11/2026, a forest fire started in Brazil,  until 03/12/2026.",
-      "guid": "WF1034228",
-      "isoDate": "2026-12-04T00:14:46.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Central African Republic, Chad",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034153",
-      "pubDate": "Sun, 29 Nov 2026 20:06:58 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 26/11/2026, a forest fire started in Central African Republic, Chad,  until 03/12/2026.",
-      "contentSnippet": "On 26/11/2026, a forest fire started in Central African Republic, Chad,  until 03/12/2026.",
-      "guid": "WF1034153",
-      "isoDate": "2026-11-29T20:06:58.000Z"
     },
     {
       "title": "Green forest fire notification in Togo, Benin, Burkina Faso",
@@ -1220,18 +1178,32 @@
       "isoDate": "2026-12-02T04:21:43.000Z"
     },
     {
-      "title": "Green forest fire notification in Niger, Burkina Faso",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034116",
-      "pubDate": "Sat, 28 Nov 2026 04:01:14 GMT",
+      "title": "Green forest fire notification in Brazil",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034228",
+      "pubDate": "Fri, 04 Dec 2026 00:14:46 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
         "url": ""
       },
-      "content": "On 26/11/2026, a forest fire started in Niger, Burkina Faso,  until 30/11/2026.",
-      "contentSnippet": "On 26/11/2026, a forest fire started in Niger, Burkina Faso,  until 30/11/2026.",
-      "guid": "WF1034116",
-      "isoDate": "2026-11-28T04:01:14.000Z"
+      "content": "On 26/11/2026, a forest fire started in Brazil,  until 03/12/2026.",
+      "contentSnippet": "On 26/11/2026, a forest fire started in Brazil,  until 03/12/2026.",
+      "guid": "WF1034228",
+      "isoDate": "2026-12-04T00:14:46.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Central African Republic, Chad",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034153",
+      "pubDate": "Sun, 29 Nov 2026 20:06:58 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 26/11/2026, a forest fire started in Central African Republic, Chad,  until 03/12/2026.",
+      "contentSnippet": "On 26/11/2026, a forest fire started in Central African Republic, Chad,  until 03/12/2026.",
+      "guid": "WF1034153",
+      "isoDate": "2026-11-29T20:06:58.000Z"
     },
     {
       "title": "Green forest fire notification in South Sudan",
@@ -1276,48 +1248,6 @@
       "isoDate": "2026-11-30T12:11:50.000Z"
     },
     {
-      "title": "Green forest fire notification in South Sudan",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034118",
-      "pubDate": "Fri, 27 Nov 2026 20:01:37 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 25/11/2026, a forest fire started in South Sudan,  until 30/11/2026.",
-      "contentSnippet": "On 25/11/2026, a forest fire started in South Sudan,  until 30/11/2026.",
-      "guid": "WF1034118",
-      "isoDate": "2026-11-27T20:01:37.000Z"
-    },
-    {
-      "title": "Green forest fire notification in South Sudan",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034204",
-      "pubDate": "Fri, 04 Dec 2026 16:18:23 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 25/11/2026, a forest fire started in South Sudan,  until 02/12/2026.",
-      "contentSnippet": "On 25/11/2026, a forest fire started in South Sudan,  until 02/12/2026.",
-      "guid": "WF1034204",
-      "isoDate": "2026-12-04T16:18:23.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Brazil",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034163",
-      "pubDate": "Mon, 30 Nov 2026 12:14:30 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 25/11/2026, a forest fire started in Brazil,  until 04/12/2026.",
-      "contentSnippet": "On 25/11/2026, a forest fire started in Brazil,  until 04/12/2026.",
-      "guid": "WF1034163",
-      "isoDate": "2026-11-30T12:14:30.000Z"
-    },
-    {
       "title": "Green forest fire notification in Ethiopia, South Sudan",
       "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034134",
       "pubDate": "Sun, 29 Nov 2026 12:06:12 GMT",
@@ -1332,6 +1262,20 @@
       "isoDate": "2026-11-29T12:06:12.000Z"
     },
     {
+      "title": "Green forest fire notification in South Sudan",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034204",
+      "pubDate": "Sat, 05 Dec 2026 00:18:58 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 25/11/2026, a forest fire started in South Sudan,  until 02/12/2026.",
+      "contentSnippet": "On 25/11/2026, a forest fire started in South Sudan,  until 02/12/2026.",
+      "guid": "WF1034204",
+      "isoDate": "2026-12-05T00:18:58.000Z"
+    },
+    {
       "title": "Green forest fire notification in Central African Republic",
       "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034154",
       "pubDate": "Tue, 01 Dec 2026 16:28:24 GMT",
@@ -1344,6 +1288,20 @@
       "contentSnippet": "On 25/11/2026, a forest fire started in Central African Republic,  until 04/12/2026.",
       "guid": "WF1034154",
       "isoDate": "2026-12-01T16:28:24.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Brazil",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034163",
+      "pubDate": "Mon, 30 Nov 2026 12:14:30 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 25/11/2026, a forest fire started in Brazil,  until 04/12/2026.",
+      "contentSnippet": "On 25/11/2026, a forest fire started in Brazil,  until 04/12/2026.",
+      "guid": "WF1034163",
+      "isoDate": "2026-11-30T12:14:30.000Z"
     },
     {
       "title": "Green forest fire notification in Ethiopia, South Sudan",
@@ -1389,34 +1347,6 @@
     },
     {
       "title": "Green forest fire notification in South Sudan",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034165",
-      "pubDate": "Mon, 30 Nov 2026 16:10:49 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 24/11/2026, a forest fire started in South Sudan,  until 01/12/2026.",
-      "contentSnippet": "On 24/11/2026, a forest fire started in South Sudan,  until 01/12/2026.",
-      "guid": "WF1034165",
-      "isoDate": "2026-11-30T16:10:49.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Cameroon",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034155",
-      "pubDate": "Mon, 30 Nov 2026 16:10:55 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 24/11/2026, a forest fire started in Cameroon,  until 30/11/2026.",
-      "contentSnippet": "On 24/11/2026, a forest fire started in Cameroon,  until 30/11/2026.",
-      "guid": "WF1034155",
-      "isoDate": "2026-11-30T16:10:55.000Z"
-    },
-    {
-      "title": "Green forest fire notification in South Sudan",
       "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034119",
       "pubDate": "Sat, 28 Nov 2026 12:02:57 GMT",
       "enclosure": {
@@ -1431,17 +1361,17 @@
     },
     {
       "title": "Green forest fire notification in South Sudan",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034099",
-      "pubDate": "Fri, 27 Nov 2026 16:03:41 GMT",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034165",
+      "pubDate": "Mon, 30 Nov 2026 16:10:49 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
         "url": ""
       },
-      "content": "On 23/11/2026, a forest fire started in South Sudan,  until 01/12/2026.",
-      "contentSnippet": "On 23/11/2026, a forest fire started in South Sudan,  until 01/12/2026.",
-      "guid": "WF1034099",
-      "isoDate": "2026-11-27T16:03:41.000Z"
+      "content": "On 24/11/2026, a forest fire started in South Sudan,  until 01/12/2026.",
+      "contentSnippet": "On 24/11/2026, a forest fire started in South Sudan,  until 01/12/2026.",
+      "guid": "WF1034165",
+      "isoDate": "2026-11-30T16:10:49.000Z"
     },
     {
       "title": "Green forest fire notification in Cameroon, Nigeria",
@@ -1456,6 +1386,20 @@
       "contentSnippet": "On 23/11/2026, a forest fire started in Cameroon, Nigeria,  until 01/12/2026.",
       "guid": "WF1034169",
       "isoDate": "2026-11-30T20:09:44.000Z"
+    },
+    {
+      "title": "Green forest fire notification in South Sudan",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034099",
+      "pubDate": "Fri, 27 Nov 2026 16:03:41 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 23/11/2026, a forest fire started in South Sudan,  until 01/12/2026.",
+      "contentSnippet": "On 23/11/2026, a forest fire started in South Sudan,  until 01/12/2026.",
+      "guid": "WF1034099",
+      "isoDate": "2026-11-27T16:03:41.000Z"
     },
     {
       "title": "Green forest fire notification in Nigeria",
@@ -1500,20 +1444,6 @@
       "isoDate": "2026-11-23T13:55:00.000Z"
     },
     {
-      "title": "Green forest fire notification in Sudan, South Sudan",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034122",
-      "pubDate": "Sat, 28 Nov 2026 12:13:11 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 22/11/2026, a forest fire started in Sudan, South Sudan,  until 02/12/2026.",
-      "contentSnippet": "On 22/11/2026, a forest fire started in Sudan, South Sudan,  until 02/12/2026.",
-      "guid": "WF1034122",
-      "isoDate": "2026-11-28T12:13:11.000Z"
-    },
-    {
       "title": "Green forest fire notification in Australia",
       "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034093",
       "pubDate": "Fri, 27 Nov 2026 08:11:22 GMT",
@@ -1528,18 +1458,18 @@
       "isoDate": "2026-11-27T08:11:22.000Z"
     },
     {
-      "title": "Green forest fire notification in Sudan",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034170",
-      "pubDate": "Fri, 04 Dec 2026 16:24:47 GMT",
+      "title": "Green forest fire notification in Brazil",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034127",
+      "pubDate": "Sat, 28 Nov 2026 20:20:08 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
         "url": ""
       },
-      "content": "On 22/11/2026, a forest fire started in Sudan,  until 30/11/2026.",
-      "contentSnippet": "On 22/11/2026, a forest fire started in Sudan,  until 30/11/2026.",
-      "guid": "WF1034170",
-      "isoDate": "2026-12-04T16:24:47.000Z"
+      "content": "On 22/11/2026, a forest fire started in Brazil,  until 03/12/2026.",
+      "contentSnippet": "On 22/11/2026, a forest fire started in Brazil,  until 03/12/2026.",
+      "guid": "WF1034127",
+      "isoDate": "2026-11-28T20:20:08.000Z"
     },
     {
       "title": "Green forest fire notification in Australia",
@@ -1570,20 +1500,6 @@
       "isoDate": "2026-11-28T20:12:16.000Z"
     },
     {
-      "title": "Green forest fire notification in Brazil",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034127",
-      "pubDate": "Sat, 28 Nov 2026 20:20:08 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 22/11/2026, a forest fire started in Brazil,  until 03/12/2026.",
-      "contentSnippet": "On 22/11/2026, a forest fire started in Brazil,  until 03/12/2026.",
-      "guid": "WF1034127",
-      "isoDate": "2026-11-28T20:20:08.000Z"
-    },
-    {
       "title": "Green forest fire notification in Australia",
       "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034176",
       "pubDate": "Tue, 01 Dec 2026 08:08:41 GMT",
@@ -1598,32 +1514,18 @@
       "isoDate": "2026-12-01T08:08:41.000Z"
     },
     {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034233",
-      "pubDate": "Fri, 04 Dec 2026 08:29:35 GMT",
+      "title": "Green forest fire notification in Sudan, South Sudan",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034122",
+      "pubDate": "Sat, 28 Nov 2026 12:13:11 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
         "url": ""
       },
-      "content": "On 21/11/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "contentSnippet": "On 21/11/2026, a forest fire started in Australia,  until 04/12/2026.",
-      "guid": "WF1034233",
-      "isoDate": "2026-12-04T08:29:35.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Brazil",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034164",
-      "pubDate": "Mon, 30 Nov 2026 20:14:36 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 21/11/2026, a forest fire started in Brazil,  until 03/12/2026.",
-      "contentSnippet": "On 21/11/2026, a forest fire started in Brazil,  until 03/12/2026.",
-      "guid": "WF1034164",
-      "isoDate": "2026-11-30T20:14:36.000Z"
+      "content": "On 22/11/2026, a forest fire started in Sudan, South Sudan,  until 02/12/2026.",
+      "contentSnippet": "On 22/11/2026, a forest fire started in Sudan, South Sudan,  until 02/12/2026.",
+      "guid": "WF1034122",
+      "isoDate": "2026-11-28T12:13:11.000Z"
     },
     {
       "title": "Green forest fire notification in Australia",
@@ -1641,31 +1543,17 @@
     },
     {
       "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034172",
-      "pubDate": "Fri, 04 Dec 2026 16:25:15 GMT",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034233",
+      "pubDate": "Fri, 04 Dec 2026 08:29:35 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
         "url": ""
       },
-      "content": "On 21/11/2026, a forest fire started in Australia,  until 30/11/2026.",
-      "contentSnippet": "On 21/11/2026, a forest fire started in Australia,  until 30/11/2026.",
-      "guid": "WF1034172",
-      "isoDate": "2026-12-04T16:25:15.000Z"
-    },
-    {
-      "title": "Green forest fire notification in South Sudan",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034148",
-      "pubDate": "Sun, 29 Nov 2026 16:23:19 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 21/11/2026, a forest fire started in South Sudan,  until 01/12/2026.",
-      "contentSnippet": "On 21/11/2026, a forest fire started in South Sudan,  until 01/12/2026.",
-      "guid": "WF1034148",
-      "isoDate": "2026-11-29T16:23:19.000Z"
+      "content": "On 21/11/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "contentSnippet": "On 21/11/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "guid": "WF1034233",
+      "isoDate": "2026-12-04T08:29:35.000Z"
     },
     {
       "title": "Green forest fire notification in Central African Republic",
@@ -1680,6 +1568,34 @@
       "contentSnippet": "On 21/11/2026, a forest fire started in Central African Republic,  until 02/12/2026.",
       "guid": "WF1034100",
       "isoDate": "2026-11-26T20:04:48.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Brazil",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034164",
+      "pubDate": "Mon, 30 Nov 2026 20:14:36 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 21/11/2026, a forest fire started in Brazil,  until 03/12/2026.",
+      "contentSnippet": "On 21/11/2026, a forest fire started in Brazil,  until 03/12/2026.",
+      "guid": "WF1034164",
+      "isoDate": "2026-11-30T20:14:36.000Z"
+    },
+    {
+      "title": "Green forest fire notification in South Sudan",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034148",
+      "pubDate": "Sun, 29 Nov 2026 16:23:19 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 21/11/2026, a forest fire started in South Sudan,  until 01/12/2026.",
+      "contentSnippet": "On 21/11/2026, a forest fire started in South Sudan,  until 01/12/2026.",
+      "guid": "WF1034148",
+      "isoDate": "2026-11-29T16:23:19.000Z"
     },
     {
       "title": "Green forest fire notification in Brazil",
@@ -1724,20 +1640,6 @@
       "isoDate": "2026-12-01T04:38:49.000Z"
     },
     {
-      "title": "Green flood alert in Colombia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104294",
-      "pubDate": "Mon, 23 Nov 2026 07:13:16 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": "https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/fl/dfo2026_1104294.png"
-      },
-      "content": "On 18/11/2026, a flood started in Colombia, lasting until 30/11/2026 (last update). The flood caused 1 deaths and 0 displaced .",
-      "contentSnippet": "On 18/11/2026, a flood started in Colombia, lasting until 30/11/2026 (last update). The flood caused 1 deaths and 0 displaced .",
-      "guid": "FL1104294",
-      "isoDate": "2026-11-23T07:13:16.000Z"
-    },
-    {
       "title": "Green forest fire notification in South Africa",
       "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033985",
       "pubDate": "Fri, 20 Nov 2026 20:03:46 GMT",
@@ -1750,20 +1652,6 @@
       "contentSnippet": "On 18/11/2026, a forest fire started in South Africa,  until 01/12/2026.",
       "guid": "WF1033985",
       "isoDate": "2026-11-20T20:03:46.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034113",
-      "pubDate": "Fri, 27 Nov 2026 16:34:28 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 18/11/2026, a forest fire started in Australia,  until 30/11/2026.",
-      "contentSnippet": "On 18/11/2026, a forest fire started in Australia,  until 30/11/2026.",
-      "guid": "WF1034113",
-      "isoDate": "2026-11-27T16:34:28.000Z"
     },
     {
       "title": "Green forest fire notification in Brazil",
@@ -1823,48 +1711,6 @@
     },
     {
       "title": "Green forest fire notification in Brazil",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034174",
-      "pubDate": "Tue, 01 Dec 2026 04:48:55 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 17/11/2026, a forest fire started in Brazil,  until 02/12/2026.",
-      "contentSnippet": "On 17/11/2026, a forest fire started in Brazil,  until 02/12/2026.",
-      "guid": "WF1034174",
-      "isoDate": "2026-12-01T04:48:55.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034105",
-      "pubDate": "Fri, 27 Nov 2026 00:08:41 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 17/11/2026, a forest fire started in Australia,  until 02/12/2026.",
-      "contentSnippet": "On 17/11/2026, a forest fire started in Australia,  until 02/12/2026.",
-      "guid": "WF1034105",
-      "isoDate": "2026-11-27T00:08:41.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034128",
-      "pubDate": "Sun, 29 Nov 2026 08:54:30 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 17/11/2026, a forest fire started in Australia,  until 02/12/2026.",
-      "contentSnippet": "On 17/11/2026, a forest fire started in Australia,  until 02/12/2026.",
-      "guid": "WF1034128",
-      "isoDate": "2026-11-29T08:54:30.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Brazil",
       "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034021",
       "pubDate": "Mon, 23 Nov 2026 00:03:45 GMT",
       "enclosure": {
@@ -1920,6 +1766,48 @@
       "isoDate": "2026-11-26T00:07:46.000Z"
     },
     {
+      "title": "Green forest fire notification in Brazil",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034174",
+      "pubDate": "Tue, 01 Dec 2026 04:48:55 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 17/11/2026, a forest fire started in Brazil,  until 02/12/2026.",
+      "contentSnippet": "On 17/11/2026, a forest fire started in Brazil,  until 02/12/2026.",
+      "guid": "WF1034174",
+      "isoDate": "2026-12-01T04:48:55.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034105",
+      "pubDate": "Fri, 27 Nov 2026 00:08:41 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 17/11/2026, a forest fire started in Australia,  until 02/12/2026.",
+      "contentSnippet": "On 17/11/2026, a forest fire started in Australia,  until 02/12/2026.",
+      "guid": "WF1034105",
+      "isoDate": "2026-11-27T00:08:41.000Z"
+    },
+    {
+      "title": "Green forest fire notification in Australia",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034128",
+      "pubDate": "Sun, 29 Nov 2026 08:54:30 GMT",
+      "enclosure": {
+        "type": "image/png",
+        "length": "1",
+        "url": ""
+      },
+      "content": "On 17/11/2026, a forest fire started in Australia,  until 02/12/2026.",
+      "contentSnippet": "On 17/11/2026, a forest fire started in Australia,  until 02/12/2026.",
+      "guid": "WF1034128",
+      "isoDate": "2026-11-29T08:54:30.000Z"
+    },
+    {
       "title": "Green forest fire notification in Madagascar",
       "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034166",
       "pubDate": "Tue, 01 Dec 2026 16:57:54 GMT",
@@ -1946,34 +1834,6 @@
       "contentSnippet": "On 16/11/2026, a flood started in Türkiye, lasting until 01/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
       "guid": "FL1104292",
       "isoDate": "2026-11-21T12:32:41.000Z"
-    },
-    {
-      "title": "Green forest fire notification in India",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034185",
-      "pubDate": "Tue, 01 Dec 2026 16:59:49 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 16/11/2026, a forest fire started in India,  until 01/12/2026.",
-      "contentSnippet": "On 16/11/2026, a forest fire started in India,  until 01/12/2026.",
-      "guid": "WF1034185",
-      "isoDate": "2026-12-01T16:59:49.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Brazil",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034090",
-      "pubDate": "Thu, 26 Nov 2026 08:08:08 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 16/11/2026, a forest fire started in Brazil,  until 30/11/2026.",
-      "contentSnippet": "On 16/11/2026, a forest fire started in Brazil,  until 30/11/2026.",
-      "guid": "WF1034090",
-      "isoDate": "2026-11-26T08:08:08.000Z"
     },
     {
       "title": "Green forest fire notification in Madagascar",
@@ -2004,32 +1864,18 @@
       "isoDate": "2026-11-24T12:05:09.000Z"
     },
     {
-      "title": "Green forest fire notification in Australia",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033937",
-      "pubDate": "Wed, 18 Nov 2026 08:05:13 GMT",
+      "title": "Green forest fire notification in India",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034185",
+      "pubDate": "Tue, 01 Dec 2026 16:59:49 GMT",
       "enclosure": {
         "type": "image/png",
         "length": "1",
         "url": ""
       },
-      "content": "On 15/11/2026, a forest fire started in Australia,  until 30/11/2026.",
-      "contentSnippet": "On 15/11/2026, a forest fire started in Australia,  until 30/11/2026.",
-      "guid": "WF1033937",
-      "isoDate": "2026-11-18T08:05:13.000Z"
-    },
-    {
-      "title": "Green forest fire notification in Brazil",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034068",
-      "pubDate": "Wed, 25 Nov 2026 20:10:47 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": ""
-      },
-      "content": "On 15/11/2026, a forest fire started in Brazil,  until 30/11/2026.",
-      "contentSnippet": "On 15/11/2026, a forest fire started in Brazil,  until 30/11/2026.",
-      "guid": "WF1034068",
-      "isoDate": "2026-11-25T20:10:47.000Z"
+      "content": "On 16/11/2026, a forest fire started in India,  until 01/12/2026.",
+      "contentSnippet": "On 16/11/2026, a forest fire started in India,  until 01/12/2026.",
+      "guid": "WF1034185",
+      "isoDate": "2026-12-01T16:59:49.000Z"
     },
     {
       "title": "Green flood alert in Peru",
@@ -2072,20 +1918,6 @@
       "contentSnippet": "On 15/10/2026, a flood started in Malaysia, lasting until 01/12/2026 (last update). The flood caused 1 deaths and 9870 displaced .",
       "guid": "FL1104239",
       "isoDate": "2026-10-19T06:44:13.000Z"
-    },
-    {
-      "title": "Green flood alert in Brazil",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104216",
-      "pubDate": "Fri, 09 Oct 2026 06:06:33 GMT",
-      "enclosure": {
-        "type": "image/png",
-        "length": "1",
-        "url": "https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/fl/dfo2026_1104216.png"
-      },
-      "content": "On 01/10/2026, a flood started in Brazil, lasting until 30/11/2026 (last update). The flood caused 13 deaths and 2117 displaced .",
-      "contentSnippet": "On 01/10/2026, a flood started in Brazil, lasting until 30/11/2026 (last update). The flood caused 13 deaths and 2117 displaced .",
-      "guid": "FL1104216",
-      "isoDate": "2026-10-09T06:06:33.000Z"
     },
     {
       "title": "Drought is on going in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
