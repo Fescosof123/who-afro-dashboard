@@ -1,8 +1,8 @@
 {
   "source": "ACMAD Continental Multi-Hazard & Advisory Bulletin (WMO Regional Climate Centre for Africa)",
-  "product_url": "https://www.acmad.org/products/weather-watch-and-prediction-products/continental-multi-hazard-outlook-2026-12-03/",
-  "pdf_url": "https://www.acmad.org/documents/1739/Continental_Hazard_Outlook_20261203.pdf",
-  "issued_on": "2026-12-03",
+  "product_url": "https://www.acmad.org/products/weather-watch-and-prediction-products/continental-multi-hazard-outlook-2026-12-07/",
+  "pdf_url": "https://www.acmad.org/documents/1749/Continental_Hazard_Outlook_20261207.pdf",
+  "issued_on": "2026-12-07",
   "sections": [
     {
       "hazard": "heavy_rain",
@@ -34,25 +34,29 @@
       "title": "Meningitis outbreak",
       "valid_from": null,
       "valid_to": null,
-      "highlight": "Emergence of Meningitis cases is likely in Mali, Burkina Faso, Benin, Togo, Niger, Nigeria, Cameroon, Chad and Sudan.",
+      "highlight": "Emergence of Meningitis cases is likely in Mauritania, Senegal, Gambia, Mali, Burkina Faso, Ghana, Togo, Benin, Niger, Nigeria, Chad, Cameroon, C.A.R., and Sudan.",
       "sentences": [
         {
-          "text": "Emergence of Meningitis cases is likely in Mali, Burkina Faso, Benin, Togo, Niger, Nigeria, Cameroon, Chad and Sudan.",
+          "text": "Emergence of Meningitis cases is likely in Mauritania, Senegal, Gambia, Mali, Burkina Faso, Ghana, Togo, Benin, Niger, Nigeria, Chad, Cameroon, C.A.R., and Sudan.",
           "level": "watch",
           "countries": [
+            "MRT",
+            "SEN",
+            "GMB",
             "MLI",
             "BFA",
-            "BEN",
+            "GHA",
             "TGO",
+            "BEN",
             "NER",
             "NGA",
-            "CMR",
             "TCD",
+            "CMR",
             "SDN"
           ]
         }
       ]
     }
   ],
-  "fetched_at": "2026-12-04T09:44:39.363Z"
+  "fetched_at": "2026-12-08T02:03:24.668Z"
 }
