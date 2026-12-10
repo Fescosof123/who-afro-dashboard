@@ -2,7 +2,9 @@
   "note": "Seed snapshot pulled 27 Oct 2026 from HDX HAPI, OCHA FTS and WHO SSA. The server refreshes it automatically.",
   "hapi": {
     "BFA": {
-      "errors": [],
+      "errors": [
+        "funding: 500"
+      ],
       "health": {
         "year": "2025",
         "source": "OCHA HNRP via HDX HAPI",
@@ -82,7 +84,9 @@
       }
     },
     "CAF": {
-      "errors": [],
+      "errors": [
+        "funding: 500"
+      ],
       "health": {
         "year": "2026",
         "source": "OCHA HNRP via HDX HAPI",
@@ -152,23 +156,25 @@
         "source": "INFORM Risk (EC JRC) via HDX HAPI"
       },
       "ipc_current": {
-        "population": 1928733,
-        "fraction": 0.29,
-        "period_start": "2025-09-01",
-        "period_end": "2026-03-31",
+        "population": 1888328,
+        "fraction": 0.27,
+        "period_start": "2026-09-01",
+        "period_end": "2027-03-31",
         "source": "IPC via HDX HAPI"
       },
       "ipc_projection": {
-        "population": 2010162,
-        "fraction": 0.31,
+        "population": 2197621,
+        "fraction": 0.32,
         "type": "first projection",
-        "period_start": "2026-04-01",
-        "period_end": "2026-08-31",
+        "period_start": "2027-04-01",
+        "period_end": "2027-08-31",
         "source": "IPC via HDX HAPI"
       }
     },
     "TCD": {
-      "errors": [],
+      "errors": [
+        "funding: 500"
+      ],
       "health": {
         "year": "2026",
         "source": "OCHA HNRP via HDX HAPI",
@@ -259,7 +265,9 @@
       }
     },
     "COD": {
-      "errors": [],
+      "errors": [
+        "funding: 500"
+      ],
       "health": {
         "year": "2026",
         "source": "OCHA HNRP via HDX HAPI",
@@ -304,14 +312,14 @@
         }
       ],
       "idps": {
-        "total": 5325646,
-        "date": "2026-02-28",
+        "total": 5285730,
+        "date": "2026-07-31",
         "operation": "Countrywide monitoring",
         "operations": [
           {
             "operation": "Countrywide monitoring",
-            "population": 5325646,
-            "date": "2026-02-28"
+            "population": 5285730,
+            "date": "2026-07-31"
           }
         ],
         "source": "IOM DTM via HDX HAPI"
@@ -374,7 +382,7 @@
           "type": "Regional response plan",
           "year": "2026",
           "requirements_usd": null,
-          "funding_usd": 120984526,
+          "funding_usd": 121170537,
           "funding_pct": null
         },
         {
@@ -383,7 +391,7 @@
           "type": "Regional response plan",
           "year": "2026",
           "requirements_usd": null,
-          "funding_usd": 6144246,
+          "funding_usd": 3640408,
           "funding_pct": null
         }
       ],
@@ -429,7 +437,9 @@
       }
     },
     "MLI": {
-      "errors": [],
+      "errors": [
+        "funding: 500"
+      ],
       "health": {
         "year": "2025",
         "source": "OCHA HNRP via HDX HAPI",
@@ -509,7 +519,9 @@
       }
     },
     "MOZ": {
-      "errors": [],
+      "errors": [
+        "funding: 500"
+      ],
       "health": {
         "year": "2026",
         "source": "OCHA HNRP via HDX HAPI",
@@ -595,7 +607,9 @@
       }
     },
     "NER": {
-      "errors": [],
+      "errors": [
+        "funding: 500"
+      ],
       "health": {
         "year": "2025",
         "source": "OCHA HNRP via HDX HAPI",
@@ -675,7 +689,9 @@
       }
     },
     "SSD": {
-      "errors": [],
+      "errors": [
+        "funding: 500"
+      ],
       "health": {
         "year": "2026",
         "source": "OCHA HNRP via HDX HAPI",
@@ -761,7 +777,9 @@
       }
     },
     "CMR": {
-      "errors": [],
+      "errors": [
+        "funding: 500"
+      ],
       "health": {
         "year": "2025",
         "source": "OCHA HNRP via HDX HAPI",
@@ -863,7 +881,9 @@
       "ipc_projection": null
     },
     "NGA": {
-      "errors": [],
+      "errors": [
+        "funding: 500"
+      ],
       "health": {
         "year": "2026",
         "source": "OCHA HNRP via HDX HAPI",
@@ -965,23 +985,11 @@
           "type": "Flash appeal",
           "year": "2025",
           "requirements_usd": 143095554,
-          "funding_usd": 21628942,
+          "funding_usd": 21296658,
           "funding_pct": 15
         }
       ],
-      "idps": {
-        "total": 45799,
-        "date": "2024-12-31",
-        "operation": "Drought Response in Southern Africa",
-        "operations": [
-          {
-            "operation": "Drought Response in Southern Africa",
-            "population": 45799,
-            "date": "2024-12-31"
-          }
-        ],
-        "source": "IOM DTM via HDX HAPI"
-      },
+      "idps": null,
       "refugees": {
         "total": 18065,
         "year": "2025",
@@ -998,7 +1006,9 @@
       "ipc_projection": null
     },
     "SDN": {
-      "errors": [],
+      "errors": [
+        "funding: 500"
+      ],
       "health": {
         "year": "2025",
         "source": "OCHA HNRP via HDX HAPI",
@@ -1036,19 +1046,7 @@
           "funding_pct": 51
         }
       ],
-      "idps": {
-        "total": 8585611,
-        "date": "2026-09-30",
-        "operation": "Armed Clashes in Sudan (Overview)",
-        "operations": [
-          {
-            "operation": "Armed Clashes in Sudan (Overview)",
-            "population": 8585611,
-            "date": "2026-09-30"
-          }
-        ],
-        "source": "IOM DTM via HDX HAPI"
-      },
+      "idps": null,
       "refugees": {
         "total": 859963,
         "year": "2025",
@@ -1078,7 +1076,9 @@
       }
     },
     "SOM": {
-      "errors": [],
+      "errors": [
+        "funding: 500"
+      ],
       "health": {
         "year": "2026",
         "source": "OCHA HNRP via HDX HAPI",
@@ -1155,8 +1155,8 @@
         "source": "IPC via HDX HAPI"
       },
       "ipc_projection": {
-        "population": 5417532,
-        "fraction": 0.28,
+        "population": 5340230,
+        "fraction": 0.27,
         "type": "first projection",
         "period_start": "2026-10-01",
         "period_end": "2026-12-31",
@@ -1193,18 +1193,18 @@
         "source": "INFORM Risk (EC JRC) via HDX HAPI"
       },
       "ipc_current": {
-        "population": 1765517,
+        "population": 1810499,
         "fraction": 0.14,
-        "period_start": "2026-04-01",
-        "period_end": "2026-05-31",
+        "period_start": "2026-09-01",
+        "period_end": "2026-10-31",
         "source": "IPC via HDX HAPI"
       },
       "ipc_projection": {
-        "population": 1018142,
-        "fraction": 0.08,
-        "type": "first projection",
-        "period_start": "2026-06-01",
-        "period_end": "2026-09-30",
+        "population": 1446215,
+        "fraction": 0.12,
+        "type": "second projection",
+        "period_start": "2027-01-01",
+        "period_end": "2027-03-31",
         "source": "IPC via HDX HAPI"
       }
     },
@@ -1281,7 +1281,9 @@
       "ipc_projection": null
     },
     "GNB": {
-      "errors": [],
+      "errors": [
+        "funding: 500"
+      ],
       "health": null,
       "health_history": {},
       "intersectoral": null,
@@ -1339,8 +1341,8 @@
       "health_requirements_usd": 53970921,
       "health_funding_usd": 15169808,
       "plan_requirements_usd": 658486359,
-      "plan_funding_usd": 170470617,
-      "unspecified_funding_usd": 21141922,
+      "plan_funding_usd": 170470857,
+      "unspecified_funding_usd": 20842162,
       "source": "OCHA FTS"
     },
     {
@@ -1363,10 +1365,10 @@
       "name": "Mozambique Humanitarian Needs and Response Plan 2026",
       "health_cluster": "Health",
       "health_requirements_usd": 37906706,
-      "health_funding_usd": 11722603,
+      "health_funding_usd": 11799774,
       "plan_requirements_usd": 534342584,
       "plan_funding_usd": 235956475,
-      "unspecified_funding_usd": 69849347,
+      "unspecified_funding_usd": 65291022,
       "source": "OCHA FTS"
     },
     {
@@ -1378,8 +1380,8 @@
       "health_requirements_usd": 33715660,
       "health_funding_usd": 25045845,
       "plan_requirements_usd": 516399423,
-      "plan_funding_usd": 373324855,
-      "unspecified_funding_usd": 88969780,
+      "plan_funding_usd": 373327302,
+      "unspecified_funding_usd": 88267242,
       "source": "OCHA FTS"
     },
     {
@@ -1389,10 +1391,10 @@
       "name": "République Centrafricaine Besoins Humanitaires et Plan de Réponse 2026",
       "health_cluster": "Santé",
       "health_requirements_usd": 13522336,
-      "health_funding_usd": 12805917,
+      "health_funding_usd": 13345917,
       "plan_requirements_usd": 264097388,
-      "plan_funding_usd": 145474715,
-      "unspecified_funding_usd": 31471112,
+      "plan_funding_usd": 145475133,
+      "unspecified_funding_usd": 20551561,
       "source": "OCHA FTS"
     },
     {
@@ -1404,8 +1406,8 @@
       "health_requirements_usd": 236507341,
       "health_funding_usd": 210951008,
       "plan_requirements_usd": 2132641156,
-      "plan_funding_usd": 1122584084,
-      "unspecified_funding_usd": 99963566,
+      "plan_funding_usd": 1122591583,
+      "unspecified_funding_usd": 95621064,
       "source": "OCHA FTS"
     },
     {
@@ -1415,9 +1417,9 @@
       "name": "Mali Besoins Humanitaires et Plan de Réponse 2026",
       "health_cluster": "Santé",
       "health_requirements_usd": 30489234,
-      "health_funding_usd": 9718024,
+      "health_funding_usd": 9578059,
       "plan_requirements_usd": 577866412,
-      "plan_funding_usd": 158576361,
+      "plan_funding_usd": 158050721,
       "unspecified_funding_usd": 14941003,
       "source": "OCHA FTS"
     },
@@ -1428,10 +1430,10 @@
       "name": "South Sudan Humanitarian Needs and Response Plan 2026",
       "health_cluster": "Health",
       "health_requirements_usd": 113653248,
-      "health_funding_usd": 61226957,
+      "health_funding_usd": 62170631,
       "plan_requirements_usd": 1463046056,
-      "plan_funding_usd": 577336604,
-      "unspecified_funding_usd": 56871817,
+      "plan_funding_usd": 577338177,
+      "unspecified_funding_usd": 55375494,
       "source": "OCHA FTS"
     },
     {
@@ -1456,8 +1458,8 @@
       "health_requirements_usd": 325279943,
       "health_funding_usd": 158327430,
       "plan_requirements_usd": 2866228593,
-      "plan_funding_usd": 1453546538,
-      "unspecified_funding_usd": 134890799,
+      "plan_funding_usd": 1453588567,
+      "unspecified_funding_usd": 134932828,
       "source": "OCHA FTS"
     },
     {
@@ -1469,8 +1471,8 @@
       "health_requirements_usd": 80000000,
       "health_funding_usd": 26558055,
       "plan_requirements_usd": 852008160,
-      "plan_funding_usd": 302254857,
-      "unspecified_funding_usd": 43373754,
+      "plan_funding_usd": 302260298,
+      "unspecified_funding_usd": 43379195,
       "source": "OCHA FTS"
     },
     {
@@ -2102,40 +2104,40 @@
     }
   },
   "fetched_at": {
-    "hapi": "2026-12-10T04:10:48.365Z",
-    "fts": "2026-12-10T04:10:48.365Z",
-    "ssa": "2026-12-10T04:10:48.365Z",
-    "hpc": "2026-12-10T04:10:48.365Z",
-    "who_fts": "2026-12-10T04:10:48.365Z"
+    "hapi": "2026-12-10T19:44:46.180Z",
+    "fts": "2026-12-10T19:44:46.180Z",
+    "ssa": "2026-12-10T19:44:46.180Z",
+    "hpc": "2026-12-10T19:44:46.180Z",
+    "who_fts": "2026-12-10T19:44:46.180Z"
   },
   "status": {
     "hapi": {
       "ok": 20,
       "total": 20,
-      "checked_at": "2026-12-10T04:10:48.365Z"
+      "checked_at": "2026-12-10T19:44:46.180Z"
     },
     "fts": {
       "ok": 12,
       "total": 12,
-      "checked_at": "2026-12-10T04:10:48.365Z"
+      "checked_at": "2026-12-10T19:44:46.180Z"
     },
     "ssa": {
       "ok": 10,
       "total": 10,
-      "checked_at": "2026-12-10T04:10:48.365Z"
+      "checked_at": "2026-12-10T19:44:46.180Z"
     },
     "hpc": {
       "ok": 29,
       "errors": 0,
-      "checked_at": "2026-12-10T04:10:48.365Z"
+      "checked_at": "2026-12-10T19:44:46.180Z"
     },
     "who_fts": {
       "ok": 20,
       "total": 20,
-      "checked_at": "2026-12-10T04:10:48.365Z"
+      "checked_at": "2026-12-10T19:44:46.180Z"
     }
   },
-  "last_attempt_at": "2026-12-10T04:10:48.365Z",
+  "last_attempt_at": "2026-12-10T19:44:46.180Z",
   "hpc": {
     "plans": {
       "1195": {
