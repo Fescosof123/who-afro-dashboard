@@ -1378,10 +1378,10 @@
       "name": "Nigeria Humanitarian Needs and Response Plan 2026",
       "health_cluster": "Health",
       "health_requirements_usd": 33715660,
-      "health_funding_usd": 25045845,
+      "health_funding_usd": 25509868,
       "plan_requirements_usd": 516399423,
-      "plan_funding_usd": 373327302,
-      "unspecified_funding_usd": 88267242,
+      "plan_funding_usd": 372850674,
+      "unspecified_funding_usd": 88002642,
       "source": "OCHA FTS"
     },
     {
@@ -1407,7 +1407,7 @@
       "health_funding_usd": 210951008,
       "plan_requirements_usd": 2132641156,
       "plan_funding_usd": 1122591583,
-      "unspecified_funding_usd": 95621064,
+      "unspecified_funding_usd": 92421064,
       "source": "OCHA FTS"
     },
     {
@@ -1472,7 +1472,7 @@
       "health_funding_usd": 26558055,
       "plan_requirements_usd": 852008160,
       "plan_funding_usd": 302260298,
-      "unspecified_funding_usd": 43379195,
+      "unspecified_funding_usd": 42513895,
       "source": "OCHA FTS"
     },
     {
@@ -1503,7 +1503,7 @@
         "deaths": 4,
         "injuries": 5,
         "start": "2025-01-01",
-        "end": "2025-12-10"
+        "end": "2025-12-11"
       },
       "annual": [
         {
@@ -1534,7 +1534,7 @@
       ],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-10"
+        "end": "2026-12-11"
       }
     },
     "CMR": {
@@ -1549,7 +1549,7 @@
         "deaths": 0,
         "injuries": 6,
         "start": "2025-01-01",
-        "end": "2025-12-10"
+        "end": "2025-12-11"
       },
       "annual": [
         {
@@ -1585,7 +1585,7 @@
       ],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-10"
+        "end": "2026-12-11"
       }
     },
     "CAF": {
@@ -1600,7 +1600,7 @@
         "deaths": 0,
         "injuries": 0,
         "start": "2025-01-01",
-        "end": "2025-12-10"
+        "end": "2025-12-11"
       },
       "annual": [
         {
@@ -1625,14 +1625,14 @@
       "monthly": [],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-10"
+        "end": "2026-12-11"
       }
     },
     "COD": {
       "ssa_id": 49,
       "ytd": {
-        "attacks": 125,
-        "deaths": 9,
+        "attacks": 131,
+        "deaths": 11,
         "injuries": 42
       },
       "prev_ytd": {
@@ -1640,13 +1640,13 @@
         "deaths": 1,
         "injuries": 11,
         "start": "2025-01-01",
-        "end": "2025-12-10"
+        "end": "2025-12-11"
       },
       "annual": [
         {
           "year": 2026,
-          "attacks": 125,
-          "deaths": 9,
+          "attacks": 131,
+          "deaths": 11,
           "injuries": 42
         },
         {
@@ -1681,7 +1681,7 @@
         {
           "year": 2026,
           "month": "Jun",
-          "attacks": 29
+          "attacks": 31
         },
         {
           "year": 2026,
@@ -1691,7 +1691,7 @@
         {
           "year": 2026,
           "month": "Aug",
-          "attacks": 16
+          "attacks": 17
         },
         {
           "year": 2026,
@@ -1707,11 +1707,16 @@
           "year": 2026,
           "month": "Nov",
           "attacks": 18
+        },
+        {
+          "year": 2026,
+          "month": "Dec",
+          "attacks": 3
         }
       ],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-10"
+        "end": "2026-12-11"
       }
     },
     "MLI": {
@@ -1726,7 +1731,7 @@
         "deaths": 1,
         "injuries": 2,
         "start": "2025-01-01",
-        "end": "2025-12-10"
+        "end": "2025-12-11"
       },
       "annual": [
         {
@@ -1787,14 +1792,14 @@
       ],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-10"
+        "end": "2026-12-11"
       }
     },
     "NER": {
       "ssa_id": 163,
       "ytd": {
-        "attacks": 3,
-        "deaths": 11,
+        "attacks": 4,
+        "deaths": 13,
         "injuries": 3
       },
       "prev_ytd": {
@@ -1802,13 +1807,13 @@
         "deaths": 0,
         "injuries": 0,
         "start": "2025-01-01",
-        "end": "2025-12-10"
+        "end": "2025-12-11"
       },
       "annual": [
         {
           "year": 2026,
-          "attacks": 3,
-          "deaths": 11,
+          "attacks": 4,
+          "deaths": 13,
           "injuries": 3
         }
       ],
@@ -1827,11 +1832,16 @@
           "year": 2026,
           "month": "Sep",
           "attacks": 1
+        },
+        {
+          "year": 2026,
+          "month": "Nov",
+          "attacks": 1
         }
       ],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-10"
+        "end": "2026-12-11"
       }
     },
     "NGA": {
@@ -1846,7 +1856,7 @@
         "deaths": 0,
         "injuries": 0,
         "start": "2025-01-01",
-        "end": "2025-12-10"
+        "end": "2025-12-11"
       },
       "annual": [
         {
@@ -1882,7 +1892,7 @@
       ],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-10"
+        "end": "2026-12-11"
       }
     },
     "SSD": {
@@ -1897,7 +1907,7 @@
         "deaths": 16,
         "injuries": 44,
         "start": "2025-01-01",
-        "end": "2025-12-10"
+        "end": "2025-12-11"
       },
       "annual": [
         {
@@ -1958,7 +1968,7 @@
       ],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-10"
+        "end": "2026-12-11"
       }
     },
     "SDN": {
@@ -1973,7 +1983,7 @@
         "deaths": 1611,
         "injuries": 259,
         "start": "2025-01-01",
-        "end": "2025-12-10"
+        "end": "2025-12-11"
       },
       "annual": [
         {
@@ -2059,7 +2069,7 @@
       ],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-10"
+        "end": "2026-12-11"
       }
     },
     "SOM": {
@@ -2074,7 +2084,7 @@
         "deaths": 0,
         "injuries": 0,
         "start": "2025-01-01",
-        "end": "2025-12-10"
+        "end": "2025-12-11"
       },
       "annual": [
         {
@@ -2099,45 +2109,45 @@
       "monthly": [],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-10"
+        "end": "2026-12-11"
       }
     }
   },
   "fetched_at": {
-    "hapi": "2026-12-10T19:44:46.180Z",
-    "fts": "2026-12-10T19:44:46.180Z",
-    "ssa": "2026-12-10T19:44:46.180Z",
-    "hpc": "2026-12-10T19:44:46.180Z",
-    "who_fts": "2026-12-10T19:44:46.180Z"
+    "hapi": "2026-12-11T10:16:40.232Z",
+    "fts": "2026-12-11T10:16:40.232Z",
+    "ssa": "2026-12-11T10:16:40.232Z",
+    "hpc": "2026-12-11T10:16:40.232Z",
+    "who_fts": "2026-12-11T10:16:40.232Z"
   },
   "status": {
     "hapi": {
       "ok": 20,
       "total": 20,
-      "checked_at": "2026-12-10T19:44:46.180Z"
+      "checked_at": "2026-12-11T10:16:40.232Z"
     },
     "fts": {
       "ok": 12,
       "total": 12,
-      "checked_at": "2026-12-10T19:44:46.180Z"
+      "checked_at": "2026-12-11T10:16:40.232Z"
     },
     "ssa": {
       "ok": 10,
       "total": 10,
-      "checked_at": "2026-12-10T19:44:46.180Z"
+      "checked_at": "2026-12-11T10:16:40.232Z"
     },
     "hpc": {
       "ok": 29,
       "errors": 0,
-      "checked_at": "2026-12-10T19:44:46.180Z"
+      "checked_at": "2026-12-11T10:16:40.232Z"
     },
     "who_fts": {
       "ok": 20,
       "total": 20,
-      "checked_at": "2026-12-10T19:44:46.180Z"
+      "checked_at": "2026-12-11T10:16:40.232Z"
     }
   },
-  "last_attempt_at": "2026-12-10T19:44:46.180Z",
+  "last_attempt_at": "2026-12-11T10:16:40.232Z",
   "hpc": {
     "plans": {
       "1195": {
@@ -2318,7 +2328,7 @@
         "end": "2025-12-31",
         "monitoring_generated": true,
         "fingerprint": "2026-11-17T12:34:53.786Z",
-        "downloaded_at": "2026-12-08T02:05:12.811Z",
+        "downloaded_at": "2026-12-11T10:20:10.739Z",
         "health": {
           "in_need": 1529765,
           "targeted": 666297,
@@ -2346,7 +2356,7 @@
         "end": "2025-12-31",
         "monitoring_generated": true,
         "fingerprint": "2026-11-17T10:58:57.892Z",
-        "downloaded_at": "2026-12-08T02:05:10.256Z",
+        "downloaded_at": "2026-12-11T10:20:05.175Z",
         "health": {
           "in_need": 2031499,
           "targeted": 1341425,
@@ -2402,7 +2412,7 @@
         "end": "2025-12-31",
         "monitoring_generated": true,
         "fingerprint": "2026-11-11T15:01:24.812Z",
-        "downloaded_at": "2026-12-08T02:05:16.826Z",
+        "downloaded_at": "2026-12-11T10:20:13.924Z",
         "health": {
           "in_need": 12935678,
           "targeted": 6000803,
@@ -2514,7 +2524,7 @@
         "end": "2025-12-31",
         "monitoring_generated": true,
         "fingerprint": "2026-11-11T15:00:38.325Z",
-        "downloaded_at": "2026-12-08T02:05:22.021Z",
+        "downloaded_at": "2026-12-11T10:20:17.278Z",
         "health": {
           "in_need": 4930892,
           "targeted": 3158720,
@@ -2852,7 +2862,7 @@
         "end": "2026-12-31",
         "monitoring_generated": false,
         "fingerprint": "2026-12-04T11:53:56.604Z",
-        "downloaded_at": "2026-12-08T02:05:05.099Z",
+        "downloaded_at": "2026-12-11T10:19:59.796Z",
         "health": {
           "in_need": 4989936,
           "targeted": 2426481,
