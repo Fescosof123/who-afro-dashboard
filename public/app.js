@@ -731,6 +731,7 @@ const els = {
   briefingHighlights: document.getElementById("briefingHighlights"),
   caveatLine: document.getElementById("caveatLine"),
   metaLine: document.getElementById("metaLine"),
+  metaDetail: document.getElementById("metaDetail"),
   mapModeRisk: document.getElementById("mapModeRisk"),
   mapModeIpc: document.getElementById("mapModeIpc"),
   operationalReportHeader: document.getElementById("operationalReportHeader"),
@@ -7313,7 +7314,9 @@ function renderMeta() {
   const freshnessLabel = policy.mode === "strict"
     ? `Freshness: strict (${policy.nutrition_max_age_years ?? "?"}y nutrition)`
     : "Freshness: advisory";
-  els.metaLine.textContent = `Last refresh: ${formatDateTime(dashboardState.generated_at)} | Sources: World Bank API + HDX nutrition fallback, GDACS RSS, ReliefWeb RSS + ReliefWeb Reports API, Copernicus CEMS Flood / GloFAS posture checks, ACAPS public context cards, ACLED Conflict Index context, FEWS NET reference discovery + FEWS country pages, ICPAC, Meteo-France La Reunion, Cyclocane, WMO Severe Weather Information Centre, IPC via HDX | ${nutritionLabel} | ${nutritionHdxLabel} | ${cycloneLabel} | ${reliefwebApiLabel} | ${cemsFloodLabel} | ${acapsLabel} | ${acledLabel} | ${fewsLabel} | ${fewsCountryPagesLabel} | ${ipcLabel} | ${freshnessLabel} | Scope: ${scopeCoverageLabel()} grouped as FCV Prioritized, FCV Accelerated, AFRO, then Other Africa.`;
+  // Footer kept to one short line; the per-source status sits behind "Source status"
+  els.metaLine.textContent = `Last refresh: ${formatDateTime(dashboardState.generated_at)}. Sources: OCHA (HDX HAPI and FTS), IOM DTM, UNHCR, IPC, INFORM, WHO, GDACS, ReliefWeb and other verified public sources.`;
+  if (els.metaDetail) els.metaDetail.textContent = `Sources in detail: World Bank API + HDX nutrition fallback, GDACS RSS, ReliefWeb RSS + ReliefWeb Reports API, Copernicus CEMS Flood / GloFAS posture checks, ACAPS public context cards, ACLED Conflict Index context, FEWS NET reference discovery + FEWS country pages, ICPAC, Meteo-France La Reunion, Cyclocane, WMO Severe Weather Information Centre, IPC via HDX | ${nutritionLabel} | ${nutritionHdxLabel} | ${cycloneLabel} | ${reliefwebApiLabel} | ${cemsFloodLabel} | ${acapsLabel} | ${acledLabel} | ${fewsLabel} | ${fewsCountryPagesLabel} | ${ipcLabel} | ${freshnessLabel} | Scope: ${scopeCoverageLabel()} grouped as FCV Prioritized, FCV Accelerated, AFRO, then Other Africa.`;
 }
 
 function updateNavBadges() {

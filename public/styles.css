@@ -3954,3 +3954,9 @@ body.printing-bulletin .panel-toggle { display: none !important; }
 .abbr-list dt { font-weight: 700; color: #0b4ea2; }
 .abbr-list dd { margin: 0; }
 @media (max-width: 600px) { .abbr-list { grid-template-columns: 1fr; } .abbr-list dd { margin-bottom: 6px; } }
+
+.footer-tech { margin-top: 2px; }
+.footer-tech > summary { cursor: pointer; display: inline-block; color: var(--muted); font-size: 0.82rem; text-decoration: underline dotted; list-style: none; }
+.footer-tech > summary::-webkit-details-marker { display: none; }
+.footer-tech[open] > summary { margin-bottom: 8px; }
+.meta-detail { font-size: 0.78rem; line-height: 1.45; margin: 6px 0 0; }
