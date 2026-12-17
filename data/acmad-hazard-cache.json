@@ -1,28 +1,28 @@
 {
   "source": "ACMAD Continental Multi-Hazard & Advisory Bulletin (WMO Regional Climate Centre for Africa)",
-  "product_url": "https://www.acmad.org/products/weather-watch-and-prediction-products/continental-multi-hazard-outlook-2026-12-14/",
-  "pdf_url": "https://www.acmad.org/documents/1755/Continental_Hazard_Outlook_20261214.pdf",
-  "issued_on": "2026-12-14",
+  "product_url": "https://www.acmad.org/products/weather-watch-and-prediction-products/continental-multi-hazard-outlook-2026-12-17/",
+  "pdf_url": "https://www.acmad.org/documents/1758/Continental_Hazard_Outlook_20261217.pdf",
+  "issued_on": "2026-12-17",
   "sections": [
     {
       "hazard": "heavy_rain",
       "title": "Heavy rainfall and strong winds",
       "valid_from": null,
       "valid_to": null,
-      "highlight": "Heavy rainfall is expected in Gabon, Angola, D.R.C., Zambia, Uganda, Tanzania, Malawi, Mozambique, and Madagascar.",
+      "highlight": "Heavy rainfall is expected in Gabon, Congo, Angola, D.R.C., Zambia, Uganda, Tanzania, Malawi, and Madagascar.",
       "sentences": [
         {
-          "text": "Heavy rainfall is expected in Gabon, Angola, D.R.C., Zambia, Uganda, Tanzania, Malawi, Mozambique, and Madagascar.",
+          "text": "Heavy rainfall is expected in Gabon, Congo, Angola, D.R.C., Zambia, Uganda, Tanzania, Malawi, and Madagascar.",
           "level": "watch",
           "countries": [
             "GAB",
+            "COG",
             "AGO",
             "COD",
             "ZMB",
             "UGA",
             "TZA",
             "MWI",
-            "MOZ",
             "MDG"
           ]
         }
@@ -57,5 +57,5 @@
       ]
     }
   ],
-  "fetched_at": "2026-12-15T12:41:03.349Z"
+  "fetched_at": "2026-12-17T18:27:46.681Z"
 }
