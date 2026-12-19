@@ -29,7 +29,17 @@
         "in_need": 4400000,
         "targeted": 3100000
       },
-      "appeals": [],
+      "appeals": [
+        {
+          "code": "HBFA26",
+          "name": "Burkina Faso Besoins Humanitaires et Plan de Réponse 2026",
+          "type": "Humanitarian needs and response plan",
+          "year": "2026",
+          "requirements_usd": 658486359,
+          "funding_usd": 177880545,
+          "funding_pct": 27
+        }
+      ],
       "idps": {
         "total": 10293,
         "date": "2019-08-30",
@@ -105,7 +115,17 @@
         "in_need": 2286959,
         "targeted": 1265483
       },
-      "appeals": [],
+      "appeals": [
+        {
+          "code": "HCAF26",
+          "name": "République Centrafricaine Besoins Humanitaires et Plan de Réponse 2026",
+          "type": "Humanitarian needs and response plan",
+          "year": "2026",
+          "requirements_usd": 264097388,
+          "funding_usd": 162052946,
+          "funding_pct": 61
+        }
+      ],
       "idps": {
         "total": 381483,
         "date": "2026-08-31",
@@ -181,7 +201,17 @@
         "in_need": 4509014,
         "targeted": 3352810
       },
-      "appeals": [],
+      "appeals": [
+        {
+          "code": "HTCD26",
+          "name": "Tchad Besoins Humanitaires et Plan de Réponse 2026",
+          "type": "Humanitarian needs and response plan",
+          "year": "2026",
+          "requirements_usd": 986069627,
+          "funding_usd": 449057257,
+          "funding_pct": 46
+        }
+      ],
       "idps": {
         "total": 242927,
         "date": "2025-12-31",
@@ -262,7 +292,17 @@
         "in_need": 14940727,
         "targeted": 7313763
       },
-      "appeals": [],
+      "appeals": [
+        {
+          "code": "HCOD26",
+          "name": "République Démocratique du Congo Besoins Humanitaires et Plan de Réponse 2026",
+          "type": "Humanitarian needs and response plan",
+          "year": "2026",
+          "requirements_usd": 2132641156,
+          "funding_usd": 1174048345,
+          "funding_pct": 55
+        }
+      ],
       "idps": {
         "total": 5285730,
         "date": "2026-07-31",
@@ -327,7 +367,26 @@
         "targeted": 15467955,
         "reached": 12800000
       },
-      "appeals": [],
+      "appeals": [
+        {
+          "code": "RREG26d",
+          "name": "Sudan Emergency: Regional Refugee Response Plan 2026",
+          "type": "Regional response plan",
+          "year": "2026",
+          "requirements_usd": null,
+          "funding_usd": 107679789,
+          "funding_pct": null
+        },
+        {
+          "code": "RREG26e",
+          "name": "Regional Migrant Response Plan for Horn of Africa to Yemen and Southern Africa 2026",
+          "type": "Regional response plan",
+          "year": "2026",
+          "requirements_usd": null,
+          "funding_usd": 3640408,
+          "funding_pct": null
+        }
+      ],
       "idps": {
         "total": 1919993,
         "date": "2024-08-31",
@@ -729,7 +788,17 @@
         "in_need": 2900000,
         "targeted": 1800000
       },
-      "appeals": [],
+      "appeals": [
+        {
+          "code": "HCMR26",
+          "name": "Cameroon Humanitarian Needs and Response Plan 2026",
+          "type": "Humanitarian needs and response plan",
+          "year": "2026",
+          "requirements_usd": 318976221,
+          "funding_usd": 126936320,
+          "funding_pct": 40
+        }
+      ],
       "idps": {
         "total": 510855,
         "date": "2025-06-30",
@@ -1099,7 +1168,17 @@
       "health": null,
       "health_history": {},
       "intersectoral": null,
-      "appeals": [],
+      "appeals": [
+        {
+          "code": "RDRC_RRP25",
+          "name": "Democratic Republic of the Congo Regional Refugee Response Plan 2025",
+          "type": "Regional response plan",
+          "year": "2025",
+          "requirements_usd": 132607381,
+          "funding_usd": 44686485,
+          "funding_pct": 34
+        }
+      ],
       "idps": {
         "total": 103070,
         "date": "2026-07-31",
@@ -1168,7 +1247,17 @@
       "health": null,
       "health_history": {},
       "intersectoral": null,
-      "appeals": [],
+      "appeals": [
+        {
+          "code": "RDRC_RRP25",
+          "name": "Democratic Republic of the Congo Regional Refugee Response Plan 2025",
+          "type": "Regional response plan",
+          "year": "2025",
+          "requirements_usd": 22496182,
+          "funding_usd": 31046905,
+          "funding_pct": 138
+        }
+      ],
       "idps": null,
       "refugees": {
         "total": 70609,
@@ -1424,7 +1513,7 @@
         "deaths": 4,
         "injuries": 5,
         "start": "2025-01-01",
-        "end": "2025-12-18"
+        "end": "2025-12-19"
       },
       "annual": [
         {
@@ -1455,7 +1544,7 @@
       ],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-18"
+        "end": "2026-12-19"
       }
     },
     "CMR": {
@@ -1470,7 +1559,7 @@
         "deaths": 0,
         "injuries": 6,
         "start": "2025-01-01",
-        "end": "2025-12-18"
+        "end": "2025-12-19"
       },
       "annual": [
         {
@@ -1506,7 +1595,7 @@
       ],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-18"
+        "end": "2026-12-19"
       }
     },
     "CAF": {
@@ -1521,7 +1610,7 @@
         "deaths": 0,
         "injuries": 0,
         "start": "2025-01-01",
-        "end": "2025-12-18"
+        "end": "2025-12-19"
       },
       "annual": [
         {
@@ -1546,7 +1635,7 @@
       "monthly": [],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-18"
+        "end": "2026-12-19"
       }
     },
     "COD": {
@@ -1561,7 +1650,7 @@
         "deaths": 1,
         "injuries": 11,
         "start": "2025-01-01",
-        "end": "2025-12-18"
+        "end": "2025-12-19"
       },
       "annual": [
         {
@@ -1637,7 +1726,7 @@
       ],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-18"
+        "end": "2026-12-19"
       }
     },
     "MLI": {
@@ -1652,7 +1741,7 @@
         "deaths": 1,
         "injuries": 2,
         "start": "2025-01-01",
-        "end": "2025-12-18"
+        "end": "2025-12-19"
       },
       "annual": [
         {
@@ -1713,7 +1802,7 @@
       ],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-18"
+        "end": "2026-12-19"
       }
     },
     "NER": {
@@ -1728,7 +1817,7 @@
         "deaths": 0,
         "injuries": 0,
         "start": "2025-01-01",
-        "end": "2025-12-18"
+        "end": "2025-12-19"
       },
       "annual": [
         {
@@ -1762,7 +1851,7 @@
       ],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-18"
+        "end": "2026-12-19"
       }
     },
     "NGA": {
@@ -1777,7 +1866,7 @@
         "deaths": 0,
         "injuries": 0,
         "start": "2025-01-01",
-        "end": "2025-12-18"
+        "end": "2025-12-19"
       },
       "annual": [
         {
@@ -1813,7 +1902,7 @@
       ],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-18"
+        "end": "2026-12-19"
       }
     },
     "SSD": {
@@ -1828,7 +1917,7 @@
         "deaths": 16,
         "injuries": 44,
         "start": "2025-01-01",
-        "end": "2025-12-18"
+        "end": "2025-12-19"
       },
       "annual": [
         {
@@ -1889,7 +1978,7 @@
       ],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-18"
+        "end": "2026-12-19"
       }
     },
     "SDN": {
@@ -1904,7 +1993,7 @@
         "deaths": 1620,
         "injuries": 276,
         "start": "2025-01-01",
-        "end": "2025-12-18"
+        "end": "2025-12-19"
       },
       "annual": [
         {
@@ -1985,7 +2074,7 @@
       ],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-18"
+        "end": "2026-12-19"
       }
     },
     "SOM": {
@@ -2000,7 +2089,7 @@
         "deaths": 0,
         "injuries": 0,
         "start": "2025-01-01",
-        "end": "2025-12-18"
+        "end": "2025-12-19"
       },
       "annual": [
         {
@@ -2041,45 +2130,45 @@
       ],
       "period": {
         "start": "2026-01-01",
-        "end": "2026-12-18"
+        "end": "2026-12-19"
       }
     }
   },
   "fetched_at": {
-    "hapi": "2026-12-18T16:16:00.352Z",
-    "fts": "2026-12-18T16:16:00.352Z",
-    "ssa": "2026-12-18T16:16:00.352Z",
-    "hpc": "2026-12-18T16:16:00.352Z",
-    "who_fts": "2026-12-18T16:16:00.352Z"
+    "hapi": "2026-12-19T06:15:55.569Z",
+    "fts": "2026-12-19T06:15:55.569Z",
+    "ssa": "2026-12-19T06:15:55.569Z",
+    "hpc": "2026-12-19T06:15:55.569Z",
+    "who_fts": "2026-12-19T06:15:55.569Z"
   },
   "status": {
     "hapi": {
       "ok": 20,
       "total": 20,
-      "checked_at": "2026-12-18T16:16:00.352Z"
+      "checked_at": "2026-12-19T06:15:55.569Z"
     },
     "fts": {
       "ok": 12,
       "total": 12,
-      "checked_at": "2026-12-18T16:16:00.352Z"
+      "checked_at": "2026-12-19T06:15:55.569Z"
     },
     "ssa": {
       "ok": 10,
       "total": 10,
-      "checked_at": "2026-12-18T16:16:00.352Z"
+      "checked_at": "2026-12-19T06:15:55.569Z"
     },
     "hpc": {
       "ok": 29,
       "errors": 0,
-      "checked_at": "2026-12-18T16:16:00.352Z"
+      "checked_at": "2026-12-19T06:15:55.569Z"
     },
     "who_fts": {
       "ok": 20,
       "total": 20,
-      "checked_at": "2026-12-18T16:16:00.352Z"
+      "checked_at": "2026-12-19T06:15:55.569Z"
     }
   },
-  "last_attempt_at": "2026-12-18T16:16:00.352Z",
+  "last_attempt_at": "2026-12-19T06:15:55.569Z",
   "hpc": {
     "plans": {
       "1195": {
