@@ -859,7 +859,7 @@
     {
       "month": "2026-12",
       "week": "2026-W53",
-      "taken_at": "2026-12-28T19:05:25.837Z",
+      "taken_at": "2026-12-29T18:57:31.303Z",
       "countries": {
         "BFA": {
           "level": "Severe",
@@ -880,7 +880,7 @@
           "ipc_fraction": null,
           "attacks_ytd": 1,
           "attack_deaths_ytd": 0,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         },
         "CAF": {
           "level": "Severe",
@@ -894,14 +894,14 @@
           "attacks_year": "2026",
           "people_in_need": 2286959,
           "health_requirements_usd": 13522336,
-          "health_funding_usd": 14171317,
+          "health_funding_usd": 14292388,
           "idps": 381483,
           "refugees": 63761,
           "displaced": 445244,
           "ipc_fraction": 0.27,
           "attacks_ytd": 0,
           "attack_deaths_ytd": 0,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         },
         "TCD": {
           "level": "Severe",
@@ -915,7 +915,7 @@
           "attacks_year": null,
           "people_in_need": 4509014,
           "health_requirements_usd": 45505747,
-          "health_funding_usd": 29091183,
+          "health_funding_usd": 30605968,
           "idps": 242927,
           "refugees": 1511634,
           "displaced": 1754561,
@@ -936,14 +936,14 @@
           "attacks_year": "2026",
           "people_in_need": 18488689,
           "health_requirements_usd": 236507341,
-          "health_funding_usd": 230784418,
+          "health_funding_usd": 237608775,
           "idps": 5285730,
           "refugees": 603844,
           "displaced": 5889574,
           "ipc_fraction": 0.23,
           "attacks_ytd": 146,
           "attack_deaths_ytd": 11,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         },
         "ETH": {
           "level": "Severe",
@@ -985,7 +985,7 @@
           "ipc_fraction": 0.06,
           "attacks_ytd": 11,
           "attack_deaths_ytd": 7,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         },
         "MOZ": {
           "level": "Severe",
@@ -999,7 +999,7 @@
           "attacks_year": null,
           "people_in_need": 2356162,
           "health_requirements_usd": 37906706,
-          "health_funding_usd": 12970905,
+          "health_funding_usd": 13896400,
           "idps": 663769,
           "refugees": 24077,
           "displaced": 687846,
@@ -1027,7 +1027,7 @@
           "ipc_fraction": 0.09,
           "attacks_ytd": 4,
           "attack_deaths_ytd": 13,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         },
         "SSD": {
           "level": "Major",
@@ -1036,19 +1036,19 @@
           "health_in_need_year": "2026",
           "health_in_need_source": "HSSD26",
           "health_in_need_publisher": "OCHA Response Monitoring (HPC), HSSD26",
-          "idps_date": "2025-02-28",
-          "ipc_period_end": "2026-07-31",
+          "idps_date": "2026-09-30",
+          "ipc_period_end": "2026-11-30",
           "attacks_year": "2026",
           "people_in_need": 9913863,
           "health_requirements_usd": 113653248,
-          "health_funding_usd": 67046561,
-          "idps": 1992513,
+          "health_funding_usd": 67041747,
+          "idps": 2417884,
           "refugees": 605064,
-          "displaced": 2597577,
-          "ipc_fraction": 0.55,
+          "displaced": 3022948,
+          "ipc_fraction": 0.47,
           "attacks_ytd": 29,
           "attack_deaths_ytd": 28,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         },
         "CMR": {
           "level": "Severe",
@@ -1069,7 +1069,7 @@
           "ipc_fraction": 0.1,
           "attacks_ytd": 2,
           "attack_deaths_ytd": 1,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         },
         "ERI": {
           "level": "Insufficient data",
@@ -1104,14 +1104,14 @@
           "attacks_year": "2026",
           "people_in_need": 5929291,
           "health_requirements_usd": 33715660,
-          "health_funding_usd": 28251066,
+          "health_funding_usd": 29065719,
           "idps": 3679757,
           "refugees": 142040,
           "displaced": 3821797,
           "ipc_fraction": 0.17,
           "attacks_ytd": 5,
           "attack_deaths_ytd": 26,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         },
         "ZWE": {
           "level": "Insufficient data",
@@ -1251,14 +1251,14 @@
           "attacks_year": "2026",
           "people_in_need": 33699770,
           "health_requirements_usd": 325279943,
-          "health_funding_usd": 180587374,
+          "health_funding_usd": 183351750,
           "idps": 8594507,
           "refugees": 859963,
           "displaced": 9454470,
           "ipc_fraction": 0.59,
           "attacks_ytd": 34,
           "attack_deaths_ytd": 198,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         },
         "SOM": {
           "level": "Severe",
@@ -1279,7 +1279,7 @@
           "ipc_fraction": 0.27,
           "attacks_ytd": 6,
           "attack_deaths_ytd": 0,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         }
       }
     }
@@ -5131,7 +5131,7 @@
     {
       "month": "2026-12",
       "week": "2026-W53",
-      "taken_at": "2026-12-28T19:05:25.837Z",
+      "taken_at": "2026-12-29T18:57:31.303Z",
       "countries": {
         "BFA": {
           "level": "Severe",
@@ -5152,7 +5152,7 @@
           "ipc_fraction": null,
           "attacks_ytd": 1,
           "attack_deaths_ytd": 0,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         },
         "CAF": {
           "level": "Severe",
@@ -5166,14 +5166,14 @@
           "attacks_year": "2026",
           "people_in_need": 2286959,
           "health_requirements_usd": 13522336,
-          "health_funding_usd": 14171317,
+          "health_funding_usd": 14292388,
           "idps": 381483,
           "refugees": 63761,
           "displaced": 445244,
           "ipc_fraction": 0.27,
           "attacks_ytd": 0,
           "attack_deaths_ytd": 0,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         },
         "TCD": {
           "level": "Severe",
@@ -5187,7 +5187,7 @@
           "attacks_year": null,
           "people_in_need": 4509014,
           "health_requirements_usd": 45505747,
-          "health_funding_usd": 29091183,
+          "health_funding_usd": 30605968,
           "idps": 242927,
           "refugees": 1511634,
           "displaced": 1754561,
@@ -5208,14 +5208,14 @@
           "attacks_year": "2026",
           "people_in_need": 18488689,
           "health_requirements_usd": 236507341,
-          "health_funding_usd": 230784418,
+          "health_funding_usd": 237608775,
           "idps": 5285730,
           "refugees": 603844,
           "displaced": 5889574,
           "ipc_fraction": 0.23,
           "attacks_ytd": 146,
           "attack_deaths_ytd": 11,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         },
         "ETH": {
           "level": "Severe",
@@ -5257,7 +5257,7 @@
           "ipc_fraction": 0.06,
           "attacks_ytd": 11,
           "attack_deaths_ytd": 7,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         },
         "MOZ": {
           "level": "Severe",
@@ -5271,7 +5271,7 @@
           "attacks_year": null,
           "people_in_need": 2356162,
           "health_requirements_usd": 37906706,
-          "health_funding_usd": 12970905,
+          "health_funding_usd": 13896400,
           "idps": 663769,
           "refugees": 24077,
           "displaced": 687846,
@@ -5299,7 +5299,7 @@
           "ipc_fraction": 0.09,
           "attacks_ytd": 4,
           "attack_deaths_ytd": 13,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         },
         "SSD": {
           "level": "Major",
@@ -5308,19 +5308,19 @@
           "health_in_need_year": "2026",
           "health_in_need_source": "HSSD26",
           "health_in_need_publisher": "OCHA Response Monitoring (HPC), HSSD26",
-          "idps_date": "2025-02-28",
-          "ipc_period_end": "2026-07-31",
+          "idps_date": "2026-09-30",
+          "ipc_period_end": "2026-11-30",
           "attacks_year": "2026",
           "people_in_need": 9913863,
           "health_requirements_usd": 113653248,
-          "health_funding_usd": 67046561,
-          "idps": 1992513,
+          "health_funding_usd": 67041747,
+          "idps": 2417884,
           "refugees": 605064,
-          "displaced": 2597577,
-          "ipc_fraction": 0.55,
+          "displaced": 3022948,
+          "ipc_fraction": 0.47,
           "attacks_ytd": 29,
           "attack_deaths_ytd": 28,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         },
         "CMR": {
           "level": "Severe",
@@ -5341,7 +5341,7 @@
           "ipc_fraction": 0.1,
           "attacks_ytd": 2,
           "attack_deaths_ytd": 1,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         },
         "ERI": {
           "level": "Insufficient data",
@@ -5376,14 +5376,14 @@
           "attacks_year": "2026",
           "people_in_need": 5929291,
           "health_requirements_usd": 33715660,
-          "health_funding_usd": 28251066,
+          "health_funding_usd": 29065719,
           "idps": 3679757,
           "refugees": 142040,
           "displaced": 3821797,
           "ipc_fraction": 0.17,
           "attacks_ytd": 5,
           "attack_deaths_ytd": 26,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         },
         "ZWE": {
           "level": "Insufficient data",
@@ -5523,14 +5523,14 @@
           "attacks_year": "2026",
           "people_in_need": 33699770,
           "health_requirements_usd": 325279943,
-          "health_funding_usd": 180587374,
+          "health_funding_usd": 183351750,
           "idps": 8594507,
           "refugees": 859963,
           "displaced": 9454470,
           "ipc_fraction": 0.59,
           "attacks_ytd": 34,
           "attack_deaths_ytd": 198,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         },
         "SOM": {
           "level": "Severe",
@@ -5551,7 +5551,7 @@
           "ipc_fraction": 0.27,
           "attacks_ytd": 6,
           "attack_deaths_ytd": 0,
-          "attacks_period_end": "2026-12-28"
+          "attacks_period_end": "2026-12-29"
         }
       }
     }
