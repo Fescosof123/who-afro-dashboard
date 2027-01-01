@@ -958,17 +958,7 @@
       "health": null,
       "health_history": {},
       "intersectoral": null,
-      "appeals": [
-        {
-          "code": "FZWE25",
-          "name": "Zimbabwe Drought Flash Appeal 2025",
-          "type": "Flash appeal",
-          "year": "2025",
-          "requirements_usd": 143095554,
-          "funding_usd": 20888948,
-          "funding_pct": 15
-        }
-      ],
+      "appeals": [],
       "idps": {
         "total": 45799,
         "date": "2024-12-31",
@@ -1168,17 +1158,7 @@
       "health": null,
       "health_history": {},
       "intersectoral": null,
-      "appeals": [
-        {
-          "code": "RDRC_RRP25",
-          "name": "Democratic Republic of the Congo Regional Refugee Response Plan 2025",
-          "type": "Regional response plan",
-          "year": "2025",
-          "requirements_usd": 132607381,
-          "funding_usd": 44686485,
-          "funding_pct": 34
-        }
-      ],
+      "appeals": [],
       "idps": {
         "total": 103070,
         "date": "2026-07-31",
@@ -1247,17 +1227,7 @@
       "health": null,
       "health_history": {},
       "intersectoral": null,
-      "appeals": [
-        {
-          "code": "RDRC_RRP25",
-          "name": "Democratic Republic of the Congo Regional Refugee Response Plan 2025",
-          "type": "Regional response plan",
-          "year": "2025",
-          "requirements_usd": 22496182,
-          "funding_usd": 31046905,
-          "funding_pct": 138
-        }
-      ],
+      "appeals": [],
       "idps": null,
       "refugees": {
         "total": 70609,
@@ -1330,190 +1300,34 @@
   },
   "fts": [
     {
-      "iso3": "CMR",
-      "plan_id": 1498,
-      "code": "HCMR26",
-      "name": "Cameroon Humanitarian Needs and Response Plan 2026",
-      "health_cluster": "Health",
-      "health_requirements_usd": 25308896,
-      "health_funding_usd": 5550082,
-      "plan_requirements_usd": 318976221,
-      "plan_funding_usd": 131062396,
-      "unspecified_funding_usd": 6363055,
-      "source": "OCHA FTS"
-    },
-    {
-      "iso3": "BFA",
-      "plan_id": 1499,
-      "code": "HBFA26",
-      "name": "Burkina Faso Besoins Humanitaires et Plan de Réponse 2026",
-      "health_cluster": "Santé",
-      "health_requirements_usd": 53970921,
-      "health_funding_usd": 16869736,
-      "plan_requirements_usd": 658486359,
-      "plan_funding_usd": 179772416,
-      "unspecified_funding_usd": 14292533,
-      "source": "OCHA FTS"
-    },
-    {
-      "iso3": "TCD",
-      "plan_id": 1501,
-      "code": "HTCD26",
-      "name": "Tchad Besoins Humanitaires et Plan de Réponse 2026",
-      "health_cluster": "Santé",
-      "health_requirements_usd": 45505747,
-      "health_funding_usd": 30819951,
-      "plan_requirements_usd": 986069627,
-      "plan_funding_usd": 475683170,
-      "unspecified_funding_usd": 69616684,
-      "source": "OCHA FTS"
-    },
-    {
-      "iso3": "MOZ",
-      "plan_id": 1506,
-      "code": "HMOZ26",
-      "name": "Mozambique Humanitarian Needs and Response Plan 2026",
-      "health_cluster": "Health",
-      "health_requirements_usd": 37906706,
-      "health_funding_usd": 15475320,
-      "plan_requirements_usd": 534342584,
-      "plan_funding_usd": 244846167,
-      "unspecified_funding_usd": 32562806,
-      "source": "OCHA FTS"
-    },
-    {
-      "iso3": "NGA",
-      "plan_id": 1508,
-      "code": "HNGA26",
-      "name": "Nigeria Humanitarian Needs and Response Plan 2026",
-      "health_cluster": "Health",
-      "health_requirements_usd": 33715660,
-      "health_funding_usd": 32958168,
-      "plan_requirements_usd": 516399423,
-      "plan_funding_usd": 394693571,
-      "unspecified_funding_usd": 58926723,
-      "source": "OCHA FTS"
-    },
-    {
       "iso3": "CAF",
-      "plan_id": 1507,
-      "code": "HCAF26",
-      "name": "République Centrafricaine Besoins Humanitaires et Plan de Réponse 2026",
+      "plan_id": 1706,
+      "code": "HCAF27",
+      "name": "République Centrafricaine Besoins Humanitaires et Plan de Réponse 2027",
       "health_cluster": "Santé",
-      "health_requirements_usd": 13522336,
-      "health_funding_usd": 14432388,
-      "plan_requirements_usd": 264097388,
-      "plan_funding_usd": 157739802,
-      "unspecified_funding_usd": 11631553,
-      "source": "OCHA FTS"
-    },
-    {
-      "iso3": "COD",
-      "plan_id": 1509,
-      "code": "HCOD26",
-      "name": "République Démocratique du Congo Besoins Humanitaires et Plan de Réponse 2026",
-      "health_cluster": "Santé",
-      "health_requirements_usd": 236507341,
-      "health_funding_usd": 250273492,
-      "plan_requirements_usd": 2132641156,
-      "plan_funding_usd": 1268468993,
-      "unspecified_funding_usd": 101781723,
-      "source": "OCHA FTS"
-    },
-    {
-      "iso3": "MLI",
-      "plan_id": 1511,
-      "code": "HMLI26",
-      "name": "Mali Besoins Humanitaires et Plan de Réponse 2026",
-      "health_cluster": "Santé",
-      "health_requirements_usd": 30489234,
-      "health_funding_usd": 9531940,
-      "plan_requirements_usd": 577866412,
-      "plan_funding_usd": 171276181,
-      "unspecified_funding_usd": 15774117,
-      "source": "OCHA FTS"
-    },
-    {
-      "iso3": "SSD",
-      "plan_id": 1512,
-      "code": "HSSD26",
-      "name": "South Sudan Humanitarian Needs and Response Plan 2026",
-      "health_cluster": "Health",
-      "health_requirements_usd": 113653248,
-      "health_funding_usd": 68166879,
-      "plan_requirements_usd": 1463046056,
-      "plan_funding_usd": 621120425,
-      "unspecified_funding_usd": 58060765,
-      "source": "OCHA FTS"
-    },
-    {
-      "iso3": "NER",
-      "plan_id": 1513,
-      "code": "HNER26",
-      "name": "Niger Besoins Humanitaires et Plan de Réponse 2026",
-      "health_cluster": "Santé",
-      "health_requirements_usd": 36319651,
-      "health_funding_usd": 13564373,
-      "plan_requirements_usd": 675619589,
-      "plan_funding_usd": 154181840,
-      "unspecified_funding_usd": 3365966,
-      "source": "OCHA FTS"
-    },
-    {
-      "iso3": "SDN",
-      "plan_id": 1514,
-      "code": "HSDN26",
-      "name": "Sudan Humanitarian Needs and Response Plan 2026",
-      "health_cluster": "Health",
-      "health_requirements_usd": 325279943,
-      "health_funding_usd": 195511102,
-      "plan_requirements_usd": 2866228593,
-      "plan_funding_usd": 1591688927,
-      "unspecified_funding_usd": 75646309,
-      "source": "OCHA FTS"
-    },
-    {
-      "iso3": "SOM",
-      "plan_id": 1516,
-      "code": "HSOM26",
-      "name": "Somalia Humanitarian Needs and Response Plan 2026",
-      "health_cluster": "Health",
-      "health_requirements_usd": 80000000,
-      "health_funding_usd": 26558055,
-      "plan_requirements_usd": 852008160,
-      "plan_funding_usd": 319519207,
-      "unspecified_funding_usd": 47068138,
-      "source": "OCHA FTS"
-    },
-    {
-      "iso3": "MDG",
-      "plan_id": 1567,
-      "code": "FMDG26",
-      "name": "Madagascar Appel Éclair Cyclones Fytia et Gezani 2026",
-      "health_cluster": "Santé",
-      "health_requirements_usd": 8297000,
-      "health_funding_usd": 4439134,
-      "plan_requirements_usd": 67953475,
-      "plan_funding_usd": 63713335,
-      "unspecified_funding_usd": 4379031,
+      "health_requirements_usd": 12471889,
+      "health_funding_usd": 1143569,
+      "plan_requirements_usd": 277599673,
+      "plan_funding_usd": 14249306,
+      "unspecified_funding_usd": 280749,
       "source": "OCHA FTS"
     }
   ],
-  "fts_year": 2026,
+  "fts_year": 2027,
   "ssa": {
     "BFA": {
       "ssa_id": 24,
       "ytd": {
-        "attacks": 1,
+        "attacks": 0,
         "deaths": 0,
         "injuries": 0
       },
       "prev_ytd": {
-        "attacks": 9,
-        "deaths": 4,
-        "injuries": 5,
-        "start": "2025-01-01",
-        "end": "2025-12-31"
+        "attacks": 0,
+        "deaths": 0,
+        "injuries": 0,
+        "start": "2026-01-01",
+        "end": "2026-01-01"
       },
       "annual": [
         {
@@ -1543,23 +1357,23 @@
         }
       ],
       "period": {
-        "start": "2026-01-01",
-        "end": "2026-12-31"
+        "start": "2027-01-01",
+        "end": "2027-01-01"
       }
     },
     "CMR": {
       "ssa_id": 38,
       "ytd": {
-        "attacks": 2,
-        "deaths": 1,
-        "injuries": 1
+        "attacks": 0,
+        "deaths": 0,
+        "injuries": 0
       },
       "prev_ytd": {
-        "attacks": 20,
+        "attacks": 0,
         "deaths": 0,
-        "injuries": 6,
-        "start": "2025-01-01",
-        "end": "2025-12-31"
+        "injuries": 0,
+        "start": "2026-01-01",
+        "end": "2026-01-01"
       },
       "annual": [
         {
@@ -1594,8 +1408,8 @@
         }
       ],
       "period": {
-        "start": "2026-01-01",
-        "end": "2026-12-31"
+        "start": "2027-01-01",
+        "end": "2027-01-01"
       }
     },
     "CAF": {
@@ -1609,8 +1423,8 @@
         "attacks": 0,
         "deaths": 0,
         "injuries": 0,
-        "start": "2025-01-01",
-        "end": "2025-12-31"
+        "start": "2026-01-01",
+        "end": "2026-01-01"
       },
       "annual": [
         {
@@ -1634,23 +1448,23 @@
       ],
       "monthly": [],
       "period": {
-        "start": "2026-01-01",
-        "end": "2026-12-31"
+        "start": "2027-01-01",
+        "end": "2027-01-01"
       }
     },
     "COD": {
       "ssa_id": 49,
       "ytd": {
-        "attacks": 146,
-        "deaths": 11,
-        "injuries": 42
+        "attacks": 0,
+        "deaths": 0,
+        "injuries": 0
       },
       "prev_ytd": {
-        "attacks": 54,
-        "deaths": 1,
-        "injuries": 11,
-        "start": "2025-01-01",
-        "end": "2025-12-31"
+        "attacks": 0,
+        "deaths": 0,
+        "injuries": 0,
+        "start": "2026-01-01",
+        "end": "2026-01-01"
       },
       "annual": [
         {
@@ -1725,23 +1539,23 @@
         }
       ],
       "period": {
-        "start": "2026-01-01",
-        "end": "2026-12-31"
+        "start": "2027-01-01",
+        "end": "2027-01-01"
       }
     },
     "MLI": {
       "ssa_id": 134,
       "ytd": {
-        "attacks": 11,
-        "deaths": 7,
-        "injuries": 7
+        "attacks": 0,
+        "deaths": 0,
+        "injuries": 0
       },
       "prev_ytd": {
-        "attacks": 21,
-        "deaths": 1,
-        "injuries": 2,
-        "start": "2025-01-01",
-        "end": "2025-12-31"
+        "attacks": 0,
+        "deaths": 0,
+        "injuries": 0,
+        "start": "2026-01-01",
+        "end": "2026-01-01"
       },
       "annual": [
         {
@@ -1801,23 +1615,23 @@
         }
       ],
       "period": {
-        "start": "2026-01-01",
-        "end": "2026-12-31"
+        "start": "2027-01-01",
+        "end": "2027-01-01"
       }
     },
     "NER": {
       "ssa_id": 163,
       "ytd": {
-        "attacks": 4,
-        "deaths": 13,
-        "injuries": 3
+        "attacks": 0,
+        "deaths": 0,
+        "injuries": 0
       },
       "prev_ytd": {
         "attacks": 0,
         "deaths": 0,
         "injuries": 0,
-        "start": "2025-01-01",
-        "end": "2025-12-31"
+        "start": "2026-01-01",
+        "end": "2026-01-01"
       },
       "annual": [
         {
@@ -1850,23 +1664,23 @@
         }
       ],
       "period": {
-        "start": "2026-01-01",
-        "end": "2026-12-31"
+        "start": "2027-01-01",
+        "end": "2027-01-01"
       }
     },
     "NGA": {
       "ssa_id": 162,
       "ytd": {
-        "attacks": 5,
-        "deaths": 26,
-        "injuries": 110
+        "attacks": 0,
+        "deaths": 0,
+        "injuries": 0
       },
       "prev_ytd": {
         "attacks": 0,
         "deaths": 0,
         "injuries": 0,
-        "start": "2025-01-01",
-        "end": "2025-12-31"
+        "start": "2026-01-01",
+        "end": "2026-01-01"
       },
       "annual": [
         {
@@ -1901,23 +1715,23 @@
         }
       ],
       "period": {
-        "start": "2026-01-01",
-        "end": "2026-12-31"
+        "start": "2027-01-01",
+        "end": "2027-01-01"
       }
     },
     "SSD": {
       "ssa_id": 247,
       "ytd": {
-        "attacks": 29,
-        "deaths": 28,
-        "injuries": 13
+        "attacks": 0,
+        "deaths": 0,
+        "injuries": 0
       },
       "prev_ytd": {
-        "attacks": 9,
-        "deaths": 16,
-        "injuries": 44,
-        "start": "2025-01-01",
-        "end": "2025-12-31"
+        "attacks": 0,
+        "deaths": 0,
+        "injuries": 0,
+        "start": "2026-01-01",
+        "end": "2026-01-01"
       },
       "annual": [
         {
@@ -1977,23 +1791,23 @@
         }
       ],
       "period": {
-        "start": "2026-01-01",
-        "end": "2026-12-31"
+        "start": "2027-01-01",
+        "end": "2027-01-01"
       }
     },
     "SDN": {
       "ssa_id": 205,
       "ytd": {
-        "attacks": 34,
-        "deaths": 198,
-        "injuries": 330
+        "attacks": 0,
+        "deaths": 0,
+        "injuries": 0
       },
       "prev_ytd": {
-        "attacks": 65,
-        "deaths": 1620,
-        "injuries": 276,
-        "start": "2025-01-01",
-        "end": "2025-12-31"
+        "attacks": 0,
+        "deaths": 0,
+        "injuries": 0,
+        "start": "2026-01-01",
+        "end": "2026-01-01"
       },
       "annual": [
         {
@@ -2073,23 +1887,23 @@
         }
       ],
       "period": {
-        "start": "2026-01-01",
-        "end": "2026-12-31"
+        "start": "2027-01-01",
+        "end": "2027-01-01"
       }
     },
     "SOM": {
       "ssa_id": 201,
       "ytd": {
-        "attacks": 6,
+        "attacks": 0,
         "deaths": 0,
-        "injuries": 1
+        "injuries": 0
       },
       "prev_ytd": {
         "attacks": 0,
         "deaths": 0,
         "injuries": 0,
-        "start": "2025-01-01",
-        "end": "2025-12-31"
+        "start": "2026-01-01",
+        "end": "2026-01-01"
       },
       "annual": [
         {
@@ -2129,440 +1943,48 @@
         }
       ],
       "period": {
-        "start": "2026-01-01",
-        "end": "2026-12-31"
+        "start": "2027-01-01",
+        "end": "2027-01-01"
       }
     }
   },
   "fetched_at": {
-    "hapi": "2026-12-31T11:00:18.409Z",
-    "fts": "2026-12-31T11:00:18.409Z",
-    "ssa": "2026-12-31T11:00:18.409Z",
-    "hpc": "2026-12-31T11:00:18.409Z",
-    "who_fts": "2026-12-31T11:00:18.409Z"
+    "hapi": "2027-01-01T00:40:20.500Z",
+    "fts": "2027-01-01T00:40:20.500Z",
+    "ssa": "2027-01-01T00:40:20.500Z",
+    "hpc": "2027-01-01T00:40:20.500Z",
+    "who_fts": "2027-01-01T00:40:20.500Z"
   },
   "status": {
     "hapi": {
       "ok": 20,
       "total": 20,
-      "checked_at": "2026-12-31T11:00:18.409Z"
+      "checked_at": "2027-01-01T00:40:20.500Z"
     },
     "fts": {
       "ok": 12,
       "total": 12,
-      "checked_at": "2026-12-31T11:00:18.409Z"
+      "checked_at": "2027-01-01T00:40:20.500Z"
     },
     "ssa": {
       "ok": 10,
       "total": 10,
-      "checked_at": "2026-12-31T11:00:18.409Z"
+      "checked_at": "2027-01-01T00:40:20.500Z"
     },
     "hpc": {
-      "ok": 29,
+      "ok": 25,
       "errors": 0,
-      "checked_at": "2026-12-31T11:00:18.409Z"
+      "checked_at": "2027-01-01T00:40:20.500Z"
     },
     "who_fts": {
       "ok": 20,
       "total": 20,
-      "checked_at": "2026-12-31T11:00:18.409Z"
+      "checked_at": "2027-01-01T00:40:20.500Z"
     }
   },
-  "last_attempt_at": "2026-12-31T11:00:18.409Z",
+  "last_attempt_at": "2027-01-01T00:40:20.500Z",
   "hpc": {
     "plans": {
-      "1195": {
-        "plan_id": 1195,
-        "iso3": "ETH",
-        "code": "HETH24",
-        "name": "Ethiopia Humanitarian Response Plan 2024",
-        "year": "2024",
-        "start": "2024-01-01",
-        "end": "2024-12-31",
-        "monitoring_generated": true,
-        "fingerprint": "2025-09-09T12:09:26.429Z",
-        "downloaded_at": "2026-12-30T07:59:46.150Z",
-        "health": {
-          "in_need": 16444109,
-          "targeted": 6660285,
-          "reach": {
-            "reached": 7267601,
-            "period_start": "2024-12-01",
-            "period_end": "2024-12-31",
-            "periods_reported": 12,
-            "decreased": false
-          }
-        },
-        "plan_totals": {
-          "in_need": 21360484,
-          "targeted": 15467955
-        },
-        "source": "OCHA Response Monitoring (HPC)"
-      },
-      "1200": {
-        "plan_id": 1200,
-        "iso3": "BDI",
-        "code": "OBDI24",
-        "name": "Burundi Plan de Réponse Inondations et Montée du Lac Tanganyika (Effets El-Niño) 2024",
-        "year": "2024",
-        "start": "2024-03-01",
-        "end": "2024-12-31",
-        "monitoring_generated": true,
-        "fingerprint": "2025-03-24T13:59:23.298Z",
-        "downloaded_at": "2026-12-30T07:59:46.912Z",
-        "health": {
-          "in_need": 545000,
-          "targeted": 306000,
-          "reach": {
-            "reached": 42868,
-            "period_start": "2024-03-01",
-            "period_end": "2024-12-31",
-            "periods_reported": 1,
-            "decreased": false
-          }
-        },
-        "plan_totals": {
-          "in_need": 614874,
-          "targeted": 306000
-        },
-        "source": "OCHA Response Monitoring (HPC)"
-      },
-      "1220": {
-        "plan_id": 1220,
-        "iso3": "SDN",
-        "code": "HSDN25",
-        "name": "Sudan Humanitarian Needs and Response Plan 2025",
-        "year": "2025",
-        "start": "2025-01-01",
-        "end": "2025-12-31",
-        "monitoring_generated": true,
-        "fingerprint": "2026-03-26T10:31:09.834Z",
-        "downloaded_at": "2026-12-30T07:59:15.280Z",
-        "health": {
-          "in_need": 20270923,
-          "targeted": 9399993,
-          "reach": {
-            "reached": 6300901,
-            "period_start": "2025-12-01",
-            "period_end": "2025-12-31",
-            "periods_reported": 12,
-            "decreased": false
-          }
-        },
-        "plan_totals": {
-          "in_need": 30440770,
-          "targeted": 20934770
-        },
-        "source": "OCHA Response Monitoring (HPC)"
-      },
-      "1221": {
-        "plan_id": 1221,
-        "iso3": "SOM",
-        "code": "HSOM25",
-        "name": "Somalia Humanitarian Needs and Response Plan 2025",
-        "year": "2025",
-        "start": "2025-01-01",
-        "end": "2025-12-31",
-        "monitoring_generated": true,
-        "fingerprint": "2026-03-12T13:27:53.831Z",
-        "downloaded_at": "2026-12-30T07:59:06.926Z",
-        "health": {
-          "in_need": 5400043,
-          "targeted": 3785402,
-          "reach": {
-            "reached": 3790000,
-            "period_start": "2025-08-01",
-            "period_end": "2025-12-31",
-            "periods_reported": 2,
-            "decreased": false
-          }
-        },
-        "plan_totals": {
-          "in_need": 5979741,
-          "targeted": 4571657
-        },
-        "source": "OCHA Response Monitoring (HPC)"
-      },
-      "1222": {
-        "plan_id": 1222,
-        "iso3": "MLI",
-        "code": "HMLI25",
-        "name": "Mali Besoins Humanitaires et Plan de Réponse 2025",
-        "year": "2025",
-        "start": "2025-01-01",
-        "end": "2025-12-31",
-        "monitoring_generated": true,
-        "fingerprint": "2026-06-16T14:08:22.906Z",
-        "downloaded_at": "2026-12-30T07:59:21.352Z",
-        "health": {
-          "in_need": 3742972,
-          "targeted": 2459208,
-          "reach": {
-            "reached": 1367807,
-            "period_start": "2025-10-01",
-            "period_end": "2025-12-31",
-            "periods_reported": 4,
-            "decreased": false
-          }
-        },
-        "plan_totals": {
-          "in_need": 6431534,
-          "targeted": 4709012
-        },
-        "source": "OCHA Response Monitoring (HPC)"
-      },
-      "1223": {
-        "plan_id": 1223,
-        "iso3": "SSD",
-        "code": "HSSD25",
-        "name": "South Sudan Humanitarian Needs and Response Plan 2025",
-        "year": "2025",
-        "start": "2025-01-01",
-        "end": "2025-12-31",
-        "monitoring_generated": true,
-        "fingerprint": "2026-02-17T07:09:59.981Z",
-        "downloaded_at": "2026-12-30T07:59:25.479Z",
-        "health": {
-          "in_need": 5657327,
-          "targeted": 3089736,
-          "reach": {
-            "reached": 1995400,
-            "period_start": "2025-01-01",
-            "period_end": "2025-12-31",
-            "periods_reported": 1,
-            "decreased": false
-          }
-        },
-        "plan_totals": {
-          "in_need": 9290088,
-          "targeted": 5386982
-        },
-        "source": "OCHA Response Monitoring (HPC)"
-      },
-      "1256": {
-        "plan_id": 1256,
-        "iso3": "CAF",
-        "code": "HCAF25",
-        "name": "République Centrafricaine Besoins Humanitaires et Plan de Réponse 2025",
-        "year": "2025",
-        "start": "2025-01-01",
-        "end": "2025-12-31",
-        "monitoring_generated": true,
-        "fingerprint": "2026-11-17T12:34:53.786Z",
-        "downloaded_at": "2026-12-31T11:03:37.246Z",
-        "health": {
-          "in_need": 1529765,
-          "targeted": 666297,
-          "reach": {
-            "reached": 414036,
-            "period_start": "2025-10-01",
-            "period_end": "2025-12-31",
-            "periods_reported": 2,
-            "decreased": false
-          }
-        },
-        "plan_totals": {
-          "in_need": 2440338,
-          "targeted": 1772631
-        },
-        "source": "OCHA Response Monitoring (HPC)"
-      },
-      "1259": {
-        "plan_id": 1259,
-        "iso3": "BFA",
-        "code": "HBFA25",
-        "name": "Burkina Faso Besoins Humanitaires et Plan de Réponse 2025",
-        "year": "2025",
-        "start": "2025-01-01",
-        "end": "2025-12-31",
-        "monitoring_generated": true,
-        "fingerprint": "2026-11-17T10:58:57.892Z",
-        "downloaded_at": "2026-12-31T11:03:46.545Z",
-        "health": {
-          "in_need": 2031499,
-          "targeted": 1341425,
-          "reach": {
-            "reached": 905690,
-            "period_start": "2025-10-01",
-            "period_end": "2025-12-31",
-            "periods_reported": 4,
-            "decreased": false
-          }
-        },
-        "plan_totals": {
-          "in_need": 5915136,
-          "targeted": 3672506
-        },
-        "source": "OCHA Response Monitoring (HPC)"
-      },
-      "1260": {
-        "plan_id": 1260,
-        "iso3": "TCD",
-        "code": "HTCD25",
-        "name": "Tchad Besoins Humanitaires et Plan de Réponse 2025",
-        "year": "2025",
-        "start": "2025-01-01",
-        "end": "2025-12-31",
-        "monitoring_generated": true,
-        "fingerprint": "2026-03-12T12:21:44.201Z",
-        "downloaded_at": "2026-12-30T07:59:29.030Z",
-        "health": {
-          "in_need": 3560753,
-          "targeted": 1129807,
-          "reach": {
-            "reached": 246878,
-            "period_start": "2025-10-01",
-            "period_end": "2025-12-31",
-            "periods_reported": 4,
-            "decreased": false
-          }
-        },
-        "plan_totals": {
-          "in_need": 7049226,
-          "targeted": 5475571
-        },
-        "source": "OCHA Response Monitoring (HPC)"
-      },
-      "1261": {
-        "plan_id": 1261,
-        "iso3": "COD",
-        "code": "HCOD25",
-        "name": "République Démocratique du Congo Besoins Humanitaires et Plan de Réponse 2025",
-        "year": "2025",
-        "start": "2025-01-01",
-        "end": "2025-12-31",
-        "monitoring_generated": true,
-        "fingerprint": "2026-11-11T15:01:24.812Z",
-        "downloaded_at": "2026-12-31T11:03:42.860Z",
-        "health": {
-          "in_need": 12935678,
-          "targeted": 6000803,
-          "reach": {
-            "reached": 5100000,
-            "period_start": "2025-12-01",
-            "period_end": "2025-12-31",
-            "periods_reported": 4,
-            "decreased": false
-          }
-        },
-        "plan_totals": {
-          "in_need": 21241767,
-          "targeted": 10988449
-        },
-        "source": "OCHA Response Monitoring (HPC)"
-      },
-      "1264": {
-        "plan_id": 1264,
-        "iso3": "NER",
-        "code": "HNER25",
-        "name": "Niger Besoins Humanitaires et Plan de Réponse 2025",
-        "year": "2025",
-        "start": "2025-01-01",
-        "end": "2025-12-31",
-        "monitoring_generated": true,
-        "fingerprint": "2026-06-02T05:03:36.018Z",
-        "downloaded_at": "2026-12-30T07:59:31.840Z",
-        "health": {
-          "in_need": 1035711,
-          "targeted": 881486,
-          "reach": {
-            "reached": 476549,
-            "period_start": "2025-10-01",
-            "period_end": "2025-12-31",
-            "periods_reported": 2,
-            "decreased": false
-          }
-        },
-        "plan_totals": {
-          "in_need": 2580329,
-          "targeted": 2132111
-        },
-        "source": "OCHA Response Monitoring (HPC)"
-      },
-      "1266": {
-        "plan_id": 1266,
-        "iso3": "CMR",
-        "code": "HCMR25",
-        "name": "Cameroon Humanitarian Response Plan 2025",
-        "year": "2025",
-        "start": "2025-01-01",
-        "end": "2025-12-31",
-        "monitoring_generated": true,
-        "fingerprint": "2026-01-06T13:57:08.304Z",
-        "downloaded_at": "2026-12-30T07:59:34.268Z",
-        "health": {
-          "in_need": 1511471,
-          "targeted": 1090263,
-          "reach": {
-            "reached": 309214,
-            "period_start": "2025-07-01",
-            "period_end": "2025-09-30",
-            "periods_reported": 3,
-            "decreased": false
-          }
-        },
-        "plan_totals": {
-          "in_need": 3322058,
-          "targeted": 2100146
-        },
-        "source": "OCHA Response Monitoring (HPC)"
-      },
-      "1267": {
-        "plan_id": 1267,
-        "iso3": "MOZ",
-        "code": "HMOZ25",
-        "name": "Mozambique Humanitarian Needs and Response Plan 2025",
-        "year": "2025",
-        "start": "2025-01-01",
-        "end": "2025-12-31",
-        "monitoring_generated": true,
-        "fingerprint": "2025-11-25T12:35:12.138Z",
-        "downloaded_at": "2026-12-30T07:59:36.742Z",
-        "health": {
-          "in_need": 460850,
-          "targeted": 433813,
-          "reach": {
-            "reached": 58596,
-            "period_start": "2025-04-01",
-            "period_end": "2025-04-30",
-            "periods_reported": 3,
-            "decreased": false
-          }
-        },
-        "plan_totals": {
-          "in_need": 1305029,
-          "targeted": 1097096
-        },
-        "source": "OCHA Response Monitoring (HPC)"
-      },
-      "1274": {
-        "plan_id": 1274,
-        "iso3": "NGA",
-        "code": "HNGA25",
-        "name": "Nigeria Humanitarian Needs and Response Plan 2025",
-        "year": "2025",
-        "start": "2025-01-01",
-        "end": "2025-12-31",
-        "monitoring_generated": true,
-        "fingerprint": "2026-11-11T15:00:38.325Z",
-        "downloaded_at": "2026-12-31T11:03:53.777Z",
-        "health": {
-          "in_need": 4930892,
-          "targeted": 3158720,
-          "reach": {
-            "reached": 1800000,
-            "period_start": "2025-12-01",
-            "period_end": "2025-12-31",
-            "periods_reported": 3,
-            "decreased": false
-          }
-        },
-        "plan_totals": {
-          "in_need": 7847048,
-          "targeted": 3584107
-        },
-        "source": "OCHA Response Monitoring (HPC)"
-      },
       "1280": {
         "plan_id": 1280,
         "iso3": "ZWE",
@@ -2588,46 +2010,6 @@
         "plan_totals": {
           "in_need": 7611301,
           "targeted": 3063939
-        },
-        "source": "OCHA Response Monitoring (HPC)"
-      },
-      "1285": {
-        "plan_id": 1285,
-        "iso3": "MOZ",
-        "code": "FMOZ25",
-        "name": "Mozambique Drought Flash Appeal 2025",
-        "year": "2025",
-        "start": "2025-01-01",
-        "end": "2025-07-31",
-        "monitoring_generated": true,
-        "fingerprint": "2025-11-25T12:37:31.908Z",
-        "downloaded_at": "2026-12-30T07:59:38.481Z",
-        "health": null,
-        "plan_totals": {
-          "in_need": 2986602,
-          "targeted": 1361982
-        },
-        "source": "OCHA Response Monitoring (HPC)"
-      },
-      "1364": {
-        "plan_id": 1364,
-        "iso3": "MOZ",
-        "code": "FMOZ25a",
-        "name": "Mozambique Tropical Cyclones Flash Appeal 2025",
-        "year": "2025",
-        "start": "2025-01-01",
-        "end": "2025-06-30",
-        "monitoring_generated": true,
-        "fingerprint": "2025-11-26T11:36:18.773Z",
-        "downloaded_at": "2026-12-30T07:59:39.650Z",
-        "health": {
-          "in_need": 731562,
-          "targeted": 581146,
-          "reach": null
-        },
-        "plan_totals": {
-          "in_need": 995639,
-          "targeted": 695859
         },
         "source": "OCHA Response Monitoring (HPC)"
       },
@@ -2894,527 +2276,351 @@
           "targeted": 2430751
         },
         "source": "OCHA Response Monitoring (HPC)"
+      },
+      "1704": {
+        "plan_id": 1704,
+        "iso3": "BFA",
+        "code": "HBFA27",
+        "name": "Burkina Faso Besoins Humanitaires et Plan de Réponse 2027",
+        "year": "2027",
+        "start": "2027-01-01",
+        "end": "2027-12-31",
+        "monitoring_generated": false,
+        "fingerprint": "2026-12-16T14:40:07.059Z",
+        "downloaded_at": "2027-01-01T00:42:08.477Z",
+        "health": null,
+        "plan_totals": null,
+        "source": "OCHA Response Monitoring (HPC)"
+      },
+      "1705": {
+        "plan_id": 1705,
+        "iso3": "COD",
+        "code": "HCOD27",
+        "name": "République Démocratique du Congo Besoins Humanitaires et Plan de Réponse 2027",
+        "year": "2027",
+        "start": "2027-01-01",
+        "end": "2027-12-31",
+        "monitoring_generated": false,
+        "fingerprint": "2026-12-16T15:07:34.061Z",
+        "downloaded_at": "2027-01-01T00:42:09.078Z",
+        "health": null,
+        "plan_totals": null,
+        "source": "OCHA Response Monitoring (HPC)"
+      },
+      "1706": {
+        "plan_id": 1706,
+        "iso3": "CAF",
+        "code": "HCAF27",
+        "name": "République Centrafricaine Besoins Humanitaires et Plan de Réponse 2027",
+        "year": "2027",
+        "start": "2027-01-01",
+        "end": "2027-12-31",
+        "monitoring_generated": false,
+        "fingerprint": "2026-12-30T10:03:54.962Z",
+        "downloaded_at": "2027-01-01T00:42:09.752Z",
+        "health": null,
+        "plan_totals": null,
+        "source": "OCHA Response Monitoring (HPC)"
+      },
+      "1707": {
+        "plan_id": 1707,
+        "iso3": "CMR",
+        "code": "HCMR27",
+        "name": "Cameroon Humanitarian Needs and Response Plan 2027",
+        "year": "2027",
+        "start": "2027-01-01",
+        "end": "2027-12-31",
+        "monitoring_generated": false,
+        "fingerprint": "2026-12-16T14:50:11.098Z",
+        "downloaded_at": "2027-01-01T00:42:10.312Z",
+        "health": null,
+        "plan_totals": null,
+        "source": "OCHA Response Monitoring (HPC)"
+      },
+      "1710": {
+        "plan_id": 1710,
+        "iso3": "MLI",
+        "code": "HMLI27",
+        "name": "Mali Besoins Humanitaires et Plan de Réponse 2027",
+        "year": "2027",
+        "start": "2027-01-01",
+        "end": "2027-12-31",
+        "monitoring_generated": false,
+        "fingerprint": "2026-12-16T15:10:30.601Z",
+        "downloaded_at": "2027-01-01T00:42:10.899Z",
+        "health": null,
+        "plan_totals": null,
+        "source": "OCHA Response Monitoring (HPC)"
+      },
+      "1712": {
+        "plan_id": 1712,
+        "iso3": "MOZ",
+        "code": "HMOZ27",
+        "name": "Mozambique Humanitarian Needs and Response Plan 2027",
+        "year": "2027",
+        "start": "2027-01-01",
+        "end": "2027-12-31",
+        "monitoring_generated": false,
+        "fingerprint": "2026-12-17T15:50:56.757Z",
+        "downloaded_at": "2027-01-01T00:42:11.488Z",
+        "health": null,
+        "plan_totals": null,
+        "source": "OCHA Response Monitoring (HPC)"
+      },
+      "1713": {
+        "plan_id": 1713,
+        "iso3": "NER",
+        "code": "HNER27",
+        "name": "Niger Besoins Humanitaires et Plan de Réponse 2027",
+        "year": "2027",
+        "start": "2027-01-01",
+        "end": "2027-12-31",
+        "monitoring_generated": false,
+        "fingerprint": "2026-12-16T15:13:57.164Z",
+        "downloaded_at": "2027-01-01T00:42:12.053Z",
+        "health": null,
+        "plan_totals": null,
+        "source": "OCHA Response Monitoring (HPC)"
+      },
+      "1714": {
+        "plan_id": 1714,
+        "iso3": "NGA",
+        "code": "HNGA27",
+        "name": "Nigeria Humanitarian Needs and Response Plan 2027",
+        "year": "2027",
+        "start": "2027-01-01",
+        "end": "2027-12-31",
+        "monitoring_generated": false,
+        "fingerprint": "2026-12-16T15:14:54.618Z",
+        "downloaded_at": "2027-01-01T00:42:12.615Z",
+        "health": null,
+        "plan_totals": null,
+        "source": "OCHA Response Monitoring (HPC)"
+      },
+      "1716": {
+        "plan_id": 1716,
+        "iso3": "SDN",
+        "code": "HSDN27",
+        "name": "Sudan Humanitarian Needs and Response Plan 2027",
+        "year": "2027",
+        "start": "2027-01-01",
+        "end": "2027-12-31",
+        "monitoring_generated": false,
+        "fingerprint": "2026-12-16T15:22:35.234Z",
+        "downloaded_at": "2027-01-01T00:42:13.181Z",
+        "health": null,
+        "plan_totals": null,
+        "source": "OCHA Response Monitoring (HPC)"
+      },
+      "1717": {
+        "plan_id": 1717,
+        "iso3": "SOM",
+        "code": "HSOM27",
+        "name": "Somalia Humanitarian Needs and Response Plan 2027",
+        "year": "2027",
+        "start": "2027-01-01",
+        "end": "2027-12-31",
+        "monitoring_generated": false,
+        "fingerprint": "2026-12-16T15:17:30.077Z",
+        "downloaded_at": "2027-01-01T00:42:13.760Z",
+        "health": null,
+        "plan_totals": null,
+        "source": "OCHA Response Monitoring (HPC)"
+      },
+      "1718": {
+        "plan_id": 1718,
+        "iso3": "SSD",
+        "code": "HSSD27",
+        "name": "South Sudan Humanitarian Needs and Response Plan 2027",
+        "year": "2027",
+        "start": "2027-01-01",
+        "end": "2027-12-31",
+        "monitoring_generated": false,
+        "fingerprint": "2026-12-16T15:18:22.448Z",
+        "downloaded_at": "2027-01-01T00:42:14.365Z",
+        "health": null,
+        "plan_totals": null,
+        "source": "OCHA Response Monitoring (HPC)"
+      },
+      "1720": {
+        "plan_id": 1720,
+        "iso3": "TCD",
+        "code": "HTCD27",
+        "name": "Tchad Besoins Humanitaires et Plan de Réponse 2027",
+        "year": "2027",
+        "start": "2027-01-01",
+        "end": "2027-12-31",
+        "monitoring_generated": false,
+        "fingerprint": "2026-12-16T15:04:46.333Z",
+        "downloaded_at": "2027-01-01T00:42:14.927Z",
+        "health": null,
+        "plan_totals": null,
+        "source": "OCHA Response Monitoring (HPC)"
       }
     },
     "years": [
+      2027,
       2026,
-      2025,
-      2024
+      2025
     ]
   },
   "who_fts": {
-    "year": 2026,
+    "year": 2027,
     "countries": {
       "BFA": {
-        "total_usd": 4018546,
-        "flows": 5,
-        "paid_usd": 3764226,
-        "commitment_usd": 254320,
-        "in_plan_usd": 4018546,
+        "total_usd": 0,
+        "flows": 0,
+        "paid_usd": 0,
+        "commitment_usd": 0,
+        "in_plan_usd": 0,
         "outside_plan_usd": 0,
-        "health_cluster_usd": 4018546,
-        "cerf_usd": 999409,
+        "health_cluster_usd": 0,
+        "cerf_usd": 0,
         "cbpf_usd": 0,
-        "cerf_grants": [
-          {
-            "code": "CERF-BFA-25-UF-WHO-39670",
-            "window": "Underfunded Emergencies",
-            "allocation": "CERF Underfunded Emergencies: Burkina Faso 2025 (Conflict - Violence/clashes)",
-            "title": "Renforcement de l’accès aux services de santé intégré primaire et secondaire pour les populations déplacées et communautés hôtes dans les régions de la Tapoa, du Liptako, du Soum et du Yaadga",
-            "emergency": "Conflict - Violence/clashes",
-            "date": "2026-06-03",
-            "usd": 999409
-          }
-        ],
-        "donors": [
-          {
-            "name": "China International Development Cooperation Agency",
-            "usd": 1478558
-          },
-          {
-            "name": "European Commission's Humanitarian Aid and Civil Protection Department",
-            "usd": 1286259
-          },
-          {
-            "name": "Central Emergency Response Fund",
-            "usd": 999409
-          },
-          {
-            "name": "Germany, Government of",
-            "usd": 254320
-          }
-        ],
-        "fts_total_usd": 4018546,
-        "previous_year_total_usd": 10883213
+        "cerf_grants": [],
+        "donors": [],
+        "fts_total_usd": 0,
+        "previous_year_total_usd": 4018546
       },
       "CAF": {
-        "total_usd": 2000000,
-        "flows": 2,
-        "paid_usd": 2000000,
+        "total_usd": 0,
+        "flows": 0,
+        "paid_usd": 0,
         "commitment_usd": 0,
-        "in_plan_usd": 2000000,
+        "in_plan_usd": 0,
         "outside_plan_usd": 0,
-        "health_cluster_usd": 2000000,
-        "cerf_usd": 2000000,
+        "health_cluster_usd": 0,
+        "cerf_usd": 0,
         "cbpf_usd": 0,
-        "cerf_grants": [
-          {
-            "code": "CERF-CAF-26-RR-WHO-41115",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: Central African Republic 2026 (Ebola readiness)",
-            "title": "Renforcement de la préparation opérationnelle et de la résilience du système de santé face au risque d'importation de la maladie à virus Ebola (MVE) en RCA",
-            "emergency": "Disease Outbreak - Ebola",
-            "date": "2026-10-01",
-            "usd": 1500000
-          },
-          {
-            "code": "CERF-CAF-26-RR-WHO-40224",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: Central African Republic Jul 2026 (Cholera)",
-            "title": "Projet visant à fournir une aide sanitaire d'urgence aux communautés affectées par le choléra dans les DS de Bimbo, Mbaïki, Bangui I, II et III en RCA",
-            "emergency": "Disease Outbreak - Cholera",
-            "date": "2026-08-24",
-            "usd": 500000
-          }
-        ],
-        "donors": [
-          {
-            "name": "Central Emergency Response Fund",
-            "usd": 2000000
-          }
-        ],
-        "fts_total_usd": 2000000,
-        "previous_year_total_usd": 620685
+        "cerf_grants": [],
+        "donors": [],
+        "fts_total_usd": 0,
+        "previous_year_total_usd": 2000000
       },
       "TCD": {
-        "total_usd": 5639114,
-        "flows": 6,
-        "paid_usd": 5510221,
-        "commitment_usd": 128893,
-        "in_plan_usd": 5639114,
+        "total_usd": 0,
+        "flows": 0,
+        "paid_usd": 0,
+        "commitment_usd": 0,
+        "in_plan_usd": 0,
         "outside_plan_usd": 0,
-        "health_cluster_usd": 5639114,
-        "cerf_usd": 2156030,
+        "health_cluster_usd": 0,
+        "cerf_usd": 0,
         "cbpf_usd": 0,
-        "cerf_grants": [
-          {
-            "code": "CERF-TCD-26-RR-WHO-41085",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: Chad Aug 2026 (Anticipatory Action – Drought)",
-            "title": "Action anticipatoire pour renforcer l’alerte précoce, maintenir les services de santé essentiels et réduire les impacts sanitaires de la sécheresse dans les provinces du Kanem, du Bahr El Ghazal et du Batha (Fenêtre 3)",
-            "emergency": "Climate / natural disaster - Drought",
-            "date": "2026-10-05",
-            "usd": 656007
-          },
-          {
-            "code": "CERF-TCD-26-RR-WHO-40796",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: Chad Jul 2026 (Displacement)",
-            "title": "Réponse sanitaire d'urgence aux nouveaux déplacements de populations dans les départements de Fouli et Kaya, et à l’épidemie de cholera, Province du Lac, Tchad",
-            "emergency": "Conflict - Displacement",
-            "date": "2026-09-02",
-            "usd": 1500023
-          }
-        ],
-        "donors": [
-          {
-            "name": "UAE Aid",
-            "usd": 3000000
-          },
-          {
-            "name": "Central Emergency Response Fund",
-            "usd": 2156030
-          },
-          {
-            "name": "European Commission's Humanitarian Aid and Civil Protection Department",
-            "usd": 354191
-          },
-          {
-            "name": "Germany, Government of",
-            "usd": 128893
-          }
-        ],
-        "fts_total_usd": 5639114,
-        "previous_year_total_usd": 5615707
+        "cerf_grants": [],
+        "donors": [],
+        "fts_total_usd": 0,
+        "previous_year_total_usd": 5639114
       },
       "COD": {
-        "total_usd": 77486377,
-        "flows": 26,
-        "paid_usd": 72957579,
-        "commitment_usd": 4528798,
-        "in_plan_usd": 75514462,
-        "outside_plan_usd": 1971915,
-        "health_cluster_usd": 75514462,
-        "cerf_usd": 20825000,
-        "cbpf_usd": 4300000,
-        "cerf_grants": [
-          {
-            "code": "CERF-COD-26-RR-WHO-39997",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: Democratic Republic of the Congo Jun 2026 (Anticipatory Action - Cholera)",
-            "title": "Projet d’action anticipatoire visant à fournir une aide sanitaire d’urgence aux communautés touchées par le choléra en République démocratique du Congo",
-            "emergency": "Disease Outbreak - Cholera",
-            "date": "2026-10-05",
-            "usd": 500000
-          },
-          {
-            "code": "CERF-COD-26-RR-WHO-41049",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: Democratic Republic of the Congo Aug 2026 (Ebola outbreak)",
-            "title": "Extension de la réponse d'urgence à la dix-septième épidémie de la maladie à virus Ebola Bundibugyo (MVEB) dans les provinces de Bas-Uele, Haut-Uele, Ituri, Nord-Kivu et Tshopo en RDC",
-            "emergency": "Disease Outbreak - Ebola",
-            "date": "2026-09-17",
-            "usd": 10250000
-          },
-          {
-            "code": "CERF-COD-26-RR-WHO-39786",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: Democratic Republic of the Congo 2026 (Ebola response)",
-            "title": "Réponse rapide à la dix-septième épidémie de la maladie à virus Ebola Bundibugyo (MVEB) dans les provinces de l'Ituri, du Nord Kivu et Sud Kivu en République Démocratique du Congo.",
-            "emergency": "Disease Outbreak - Ebola",
-            "date": "2026-07-31",
-            "usd": 4000000
-          },
-          {
-            "code": "CERF-COD-25-UF-WHO-39665",
-            "window": "Underfunded Emergencies",
-            "allocation": "CERF Underfunded Emergencies: Democratic Republic of the Congo 2025 (Conflict Displacement )",
-            "title": "Renforcement de l’accès aux services de santé essentiels et d’urgence pour les populations affectées par les conflits dans 17 zones de santé de 4 provinces de l’Est de la RDC",
-            "emergency": "Conflict - Displacement",
-            "date": "2026-06-01",
-            "usd": 5700000
-          },
-          {
-            "code": "CERF-COD-25-RR-WHO-38827",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: Democratic Republic of the Congo Dec 2025 (Anticipatory Action - Cholera)",
-            "title": "Projet d’action anticipatoire visant à fournir une aide sanitaire d’urgence aux communautés touchées par le choléra dans la ZS Butumba dans la Provinces du Haut-Lomami.",
-            "emergency": "Disease Outbreak - Cholera",
-            "date": "2026-03-03",
-            "usd": 375000
-          }
-        ],
-        "donors": [
-          {
-            "name": "United Kingdom, Government of",
-            "usd": 29742478
-          },
-          {
-            "name": "Central Emergency Response Fund",
-            "usd": 20825000
-          },
-          {
-            "name": "European Commission's Humanitarian Aid and Civil Protection Department",
-            "usd": 5823826
-          },
-          {
-            "name": "Gates Foundation",
-            "usd": 5000000
-          },
-          {
-            "name": "Democratic Republic of the Congo Humanitarian Fund",
-            "usd": 4300000
-          },
-          {
-            "name": "Swiss Development Cooperation/Swiss Humanitarian Aid",
-            "usd": 2537313
-          },
-          {
-            "name": "Novo Nordisk",
-            "usd": 2292877
-          },
-          {
-            "name": "Switzerland, Government of",
-            "usd": 1971915
-          }
-        ],
-        "fts_total_usd": 77486377,
-        "previous_year_total_usd": 26597486
+        "total_usd": 0,
+        "flows": 0,
+        "paid_usd": 0,
+        "commitment_usd": 0,
+        "in_plan_usd": 0,
+        "outside_plan_usd": 0,
+        "health_cluster_usd": 0,
+        "cerf_usd": 0,
+        "cbpf_usd": 0,
+        "cerf_grants": [],
+        "donors": [],
+        "fts_total_usd": 0,
+        "previous_year_total_usd": 77486377
       },
       "ETH": {
-        "total_usd": 12616002,
-        "flows": 8,
-        "paid_usd": 9807723,
-        "commitment_usd": 2808279,
-        "in_plan_usd": 6429423,
-        "outside_plan_usd": 6186579,
+        "total_usd": 0,
+        "flows": 0,
+        "paid_usd": 0,
+        "commitment_usd": 0,
+        "in_plan_usd": 0,
+        "outside_plan_usd": 0,
         "health_cluster_usd": 0,
-        "cerf_usd": 5199913,
+        "cerf_usd": 0,
         "cbpf_usd": 0,
-        "cerf_grants": [
-          {
-            "code": "CERF-ETH-26-RR-WHO-42157",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: Ethiopia Oct 2026 (conflict)",
-            "title": "Emergency Health Assistance to the Northern Ethiopia crisis",
-            "emergency": "Conflict - Displacement",
-            "date": "2026-11-18",
-            "usd": 1500000
-          },
-          {
-            "code": "CERF-ETH-26-RR-WHO-40132",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: Ethiopia 2026 (South Sudanese refugees)",
-            "title": "Life-Saving Emergency Health Response for Newly Arrived Refugees and Host Communities in Gambella Region",
-            "emergency": "Conflict - Refugees",
-            "date": "2026-08-19",
-            "usd": 699915
-          },
-          {
-            "code": "CERF-ETH-25-UF-WHO-39681",
-            "window": "Underfunded Emergencies",
-            "allocation": "CERF Underfunded Emergencies: Ethiopia 2025 (displacement)",
-            "title": "Life-Saving Emergency Health Response in Underfunded and Conflict-Affected Areas of Tigray, Amhara, Oromia and Contested areas",
-            "emergency": "Conflict - Displacement",
-            "date": "2026-06-26",
-            "usd": 1999999
-          },
-          {
-            "code": "CERF-ETH-26-RR-WHO-38895",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: Ethiopia 2026 (Below-average rainfall)",
-            "title": "Emergency health assistance to affected by drought in Oromia, Somali and South Ethiopia Regions",
-            "emergency": "Climate / natural disaster - Drought",
-            "date": "2026-02-12",
-            "usd": 999999
-          }
-        ],
-        "donors": [
-          {
-            "name": "European Commission's Humanitarian Aid and Civil Protection Department",
-            "usd": 6429423
-          },
-          {
-            "name": "Central Emergency Response Fund",
-            "usd": 5199913
-          },
-          {
-            "name": "Japan, Government of",
-            "usd": 986666
-          }
-        ],
-        "fts_total_usd": 13990274,
-        "previous_year_total_usd": 5713152
+        "cerf_grants": [],
+        "donors": [],
+        "fts_total_usd": 0,
+        "previous_year_total_usd": 13990274
       },
       "MLI": {
-        "total_usd": 954319,
-        "flows": 4,
-        "paid_usd": 699999,
-        "commitment_usd": 254320,
-        "in_plan_usd": 954319,
+        "total_usd": 0,
+        "flows": 0,
+        "paid_usd": 0,
+        "commitment_usd": 0,
+        "in_plan_usd": 0,
         "outside_plan_usd": 0,
-        "health_cluster_usd": 954319,
-        "cerf_usd": 699999,
+        "health_cluster_usd": 0,
+        "cerf_usd": 0,
         "cbpf_usd": 0,
-        "cerf_grants": [
-          {
-            "code": "CERF-MLI-25-UF-WHO-39660",
-            "window": "Underfunded Emergencies",
-            "allocation": "CERF Underfunded Emergencies: Mali 2025 (Conflict - Violence/clashes)",
-            "title": "Assistance sanitaire d’urgence aux populations affectées dans les régions de Tombouctou et Gao dans les DS ciblés",
-            "emergency": "Conflict - Violence/clashes",
-            "date": "2026-06-16",
-            "usd": 699999
-          }
-        ],
-        "donors": [
-          {
-            "name": "Central Emergency Response Fund",
-            "usd": 699999
-          },
-          {
-            "name": "Germany, Government of",
-            "usd": 254320
-          }
-        ],
-        "fts_total_usd": 954319,
-        "previous_year_total_usd": 1659397
+        "cerf_grants": [],
+        "donors": [],
+        "fts_total_usd": 0,
+        "previous_year_total_usd": 954319
       },
       "MOZ": {
-        "total_usd": 337110,
-        "flows": 2,
-        "paid_usd": 181677,
-        "commitment_usd": 155433,
-        "in_plan_usd": 337110,
+        "total_usd": 0,
+        "flows": 0,
+        "paid_usd": 0,
+        "commitment_usd": 0,
+        "in_plan_usd": 0,
         "outside_plan_usd": 0,
-        "health_cluster_usd": 337110,
+        "health_cluster_usd": 0,
+        "cerf_usd": 0,
+        "cbpf_usd": 0,
+        "cerf_grants": [],
+        "donors": [],
+        "fts_total_usd": 0,
+        "previous_year_total_usd": 337110
+      },
+      "NER": {
+        "total_usd": 0,
+        "flows": 0,
+        "paid_usd": 0,
+        "commitment_usd": 0,
+        "in_plan_usd": 0,
+        "outside_plan_usd": 0,
+        "health_cluster_usd": 0,
+        "cerf_usd": 0,
+        "cbpf_usd": 0,
+        "cerf_grants": [],
+        "donors": [],
+        "fts_total_usd": 0,
+        "previous_year_total_usd": 1669547
+      },
+      "SSD": {
+        "total_usd": 203110,
+        "flows": 1,
+        "paid_usd": 0,
+        "commitment_usd": 203110,
+        "in_plan_usd": 0,
+        "outside_plan_usd": 203110,
+        "health_cluster_usd": 0,
         "cerf_usd": 0,
         "cbpf_usd": 0,
         "cerf_grants": [],
         "donors": [
           {
-            "name": "Mohamed Bin Zayed Foundation For Humanity",
-            "usd": 181677
-          },
-          {
             "name": "European Commission's Humanitarian Aid and Civil Protection Department",
-            "usd": 155433
+            "usd": 203110
           }
         ],
-        "fts_total_usd": 337110,
-        "previous_year_total_usd": 2504038
-      },
-      "NER": {
-        "total_usd": 1669547,
-        "flows": 4,
-        "paid_usd": 1500000,
-        "commitment_usd": 169547,
-        "in_plan_usd": 1669547,
-        "outside_plan_usd": 0,
-        "health_cluster_usd": 1669547,
-        "cerf_usd": 1500000,
-        "cbpf_usd": 0,
-        "cerf_grants": [
-          {
-            "code": "CERF-NER-26-RR-WHO-39190",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: Niger Feb 2026 (Displacement)",
-            "title": "Assistance médico-sanitaire aux personnes déplacées internes et populations vulnérables dans les régions sanitaires de Tillabéri et Maradi au Niger.",
-            "emergency": "Conflict - Displacement",
-            "date": "2026-04-09",
-            "usd": 1000000
-          },
-          {
-            "code": "CERF-NER-25-RR-WHO-38010",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: Niger Oct 2025 (Anticipatory Action - Floods)",
-            "title": "Action d’urgence sanitaire pour le renforcement de la résilience face aux risques climatiques et aux inondations dans les communes vulnérables de Dosso et Tillabéri",
-            "emergency": "Climate / natural disaster - Flood",
-            "date": "2026-01-21",
-            "usd": 500000
-          }
-        ],
-        "donors": [
-          {
-            "name": "Central Emergency Response Fund",
-            "usd": 1500000
-          },
-          {
-            "name": "Germany, Government of",
-            "usd": 169547
-          }
-        ],
-        "fts_total_usd": 1669547,
-        "previous_year_total_usd": 1792194
-      },
-      "SSD": {
-        "total_usd": 15431747,
-        "flows": 18,
-        "paid_usd": 13959236,
-        "commitment_usd": 1472511,
-        "in_plan_usd": 15431747,
-        "outside_plan_usd": 0,
-        "health_cluster_usd": 14660929,
-        "cerf_usd": 7199372,
-        "cbpf_usd": 2999957,
-        "cerf_grants": [
-          {
-            "code": "CERF-SSD-26-RR-WHO-41743",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: South Sudan 2026 (El Niño-related drought)",
-            "title": "Strengthening Access to Essential Health Services and Emergency Health Supplies for Drought-Affected Populations in Eastern Equatoria and Northern Bahr el Ghazal States, South Sudan",
-            "emergency": "Climate / natural disaster - Drought",
-            "date": "2026-10-20",
-            "usd": 629142
-          },
-          {
-            "code": "CERF-SSD-26-RR-WHO-40069",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: South Sudan 2026 (Ebola readiness)",
-            "title": "Strengthening Operational Readiness for Early Detection, Rapid Containment and Prevention of Ebola Virus Disease in South Sudan's 15 High-Risk Border Counties.",
-            "emergency": "Disease Outbreak - Ebola",
-            "date": "2026-08-28",
-            "usd": 3036821
-          },
-          {
-            "code": "CERF-SSD-26-RR-WHO-39779",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: South Sudan May 2026 (Displacement and food insecurity)",
-            "title": "Strengthening Emergency Health, Nutrition, WASH, and Outbreak Preparedness in Priority Counties of South Sudan: Akobo, Nyirol, Uror, Akoka, Nasir/Luakpiny, Ulang, and Abiemnhom Administrative Area",
-            "emergency": "Conflict - Displacement",
-            "date": "2026-07-07",
-            "usd": 2200000
-          },
-          {
-            "code": "CERF-SSD-26-RR-WHO-38961",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: South Sudan 2026 (Internal displacement)",
-            "title": "Strengthening Emergency Health Services and Disease Prevention in Nyirol, Uror, Akobo, Duk, Awerial, and Ulang",
-            "emergency": "Conflict - Displacement",
-            "date": "2026-03-03",
-            "usd": 1333409
-          }
-        ],
-        "donors": [
-          {
-            "name": "Central Emergency Response Fund",
-            "usd": 7199372
-          },
-          {
-            "name": "European Commission's Humanitarian Aid and Civil Protection Department",
-            "usd": 3536662
-          },
-          {
-            "name": "South Sudan Humanitarian Fund",
-            "usd": 2999957
-          },
-          {
-            "name": "United Kingdom, Government of",
-            "usd": 660502
-          },
-          {
-            "name": "Saudi Arabia (Kingdom of), Government of",
-            "usd": 484771
-          },
-          {
-            "name": "Germany, Government of",
-            "usd": 429645
-          },
-          {
-            "name": "United Nations Interim Security Force for Abyei",
-            "usd": 100000
-          },
-          {
-            "name": "Switzerland, Government of",
-            "usd": 20838
-          }
-        ],
-        "fts_total_usd": 15431643,
-        "previous_year_total_usd": 8033037
+        "fts_total_usd": 203110,
+        "previous_year_total_usd": 15431643
       },
       "CMR": {
-        "total_usd": 754282,
-        "flows": 3,
-        "paid_usd": 499962,
-        "commitment_usd": 254320,
-        "in_plan_usd": 754282,
+        "total_usd": 0,
+        "flows": 0,
+        "paid_usd": 0,
+        "commitment_usd": 0,
+        "in_plan_usd": 0,
         "outside_plan_usd": 0,
-        "health_cluster_usd": 754282,
-        "cerf_usd": 499962,
+        "health_cluster_usd": 0,
+        "cerf_usd": 0,
         "cbpf_usd": 0,
-        "cerf_grants": [
-          {
-            "code": "CERF-CMR-26-RR-WHO-40750",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: Cameroon Jul 2026 (Cholera outbreak)",
-            "title": "Réponse d’urgence intégrée pour renforcer la surveillance, le diagnostic, la prise en charge et la coordination afin de contenir l’épidémie de choléra dans la région de l’Extrême-Nord du Cameroun.",
-            "emergency": "Disease Outbreak - Cholera",
-            "date": "2026-09-09",
-            "usd": 499962
-          }
-        ],
-        "donors": [
-          {
-            "name": "Central Emergency Response Fund",
-            "usd": 499962
-          },
-          {
-            "name": "Germany, Government of",
-            "usd": 254320
-          }
-        ],
-        "fts_total_usd": 754282,
-        "previous_year_total_usd": 722162
+        "cerf_grants": [],
+        "donors": [],
+        "fts_total_usd": 0,
+        "previous_year_total_usd": 754282
       },
       "ERI": {
         "total_usd": 0,
@@ -3432,96 +2638,27 @@
         "previous_year_total_usd": 0
       },
       "NGA": {
-        "total_usd": 2200000,
-        "flows": 1,
-        "paid_usd": 2200000,
+        "total_usd": 0,
+        "flows": 0,
+        "paid_usd": 0,
         "commitment_usd": 0,
-        "in_plan_usd": 2200000,
+        "in_plan_usd": 0,
         "outside_plan_usd": 0,
-        "health_cluster_usd": 2200000,
-        "cerf_usd": 2200000,
+        "health_cluster_usd": 0,
+        "cerf_usd": 0,
         "cbpf_usd": 0,
-        "cerf_grants": [
-          {
-            "code": "CERF-NGA-26-RR-WHO-39783",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: Nigeria May 2026 (Cholera)",
-            "title": "Support in transmission containment and reduction of related mortality of Cholera disease in 17 high priority LGAs across 4 states in Nigeria.",
-            "emergency": "Disease Outbreak - Cholera",
-            "date": "2026-06-11",
-            "usd": 2200000
-          }
-        ],
-        "donors": [
-          {
-            "name": "Central Emergency Response Fund",
-            "usd": 2200000
-          }
-        ],
-        "fts_total_usd": 2200000,
-        "previous_year_total_usd": 2313716
+        "cerf_grants": [],
+        "donors": [],
+        "fts_total_usd": 0,
+        "previous_year_total_usd": 2200000
       },
       "ZWE": {
-        "total_usd": 86666,
-        "flows": 1,
-        "paid_usd": 86666,
-        "commitment_usd": 0,
-        "in_plan_usd": 0,
-        "outside_plan_usd": 86666,
-        "health_cluster_usd": 0,
-        "cerf_usd": 0,
-        "cbpf_usd": 0,
-        "cerf_grants": [],
-        "donors": [
-          {
-            "name": "Japan, Government of",
-            "usd": 86666
-          }
-        ],
-        "fts_total_usd": 86666,
-        "previous_year_total_usd": 0
-      },
-      "BDI": {
-        "total_usd": 973305,
-        "flows": 2,
-        "paid_usd": 800000,
-        "commitment_usd": 173305,
-        "in_plan_usd": 0,
-        "outside_plan_usd": 973305,
-        "health_cluster_usd": 0,
-        "cerf_usd": 800000,
-        "cbpf_usd": 0,
-        "cerf_grants": [
-          {
-            "code": "CERF-BDI-26-RR-WHO-39980",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: Burundi 2026 (Ebola readiness)",
-            "title": "Projet santé de préparation à la Maladie à Virus Ebola dans les districts sanitaires de Mukaza, Mutimbuzi, Nyanza-Lac, Muyinga et Mpanda au Burundi",
-            "emergency": "Disease Outbreak - Ebola",
-            "date": "2026-08-03",
-            "usd": 800000
-          }
-        ],
-        "donors": [
-          {
-            "name": "Central Emergency Response Fund",
-            "usd": 800000
-          },
-          {
-            "name": "European Commission's Humanitarian Aid and Civil Protection Department",
-            "usd": 173305
-          }
-        ],
-        "fts_total_usd": 973305,
-        "previous_year_total_usd": 955049
-      },
-      "COM": {
-        "total_usd": 1077,
+        "total_usd": 15177,
         "flows": 1,
         "paid_usd": 0,
-        "commitment_usd": 1077,
+        "commitment_usd": 15177,
         "in_plan_usd": 0,
-        "outside_plan_usd": 1077,
+        "outside_plan_usd": 15177,
         "health_cluster_usd": 0,
         "cerf_usd": 0,
         "cbpf_usd": 0,
@@ -3529,31 +2666,61 @@
         "donors": [
           {
             "name": "European Commission's Humanitarian Aid and Civil Protection Department",
-            "usd": 1077
+            "usd": 15177
           }
         ],
-        "fts_total_usd": 1077,
-        "previous_year_total_usd": 0
+        "fts_total_usd": 15177,
+        "previous_year_total_usd": 86666
       },
-      "COG": {
-        "total_usd": 46666,
+      "BDI": {
+        "total_usd": 198791,
         "flows": 1,
-        "paid_usd": 46666,
-        "commitment_usd": 0,
+        "paid_usd": 0,
+        "commitment_usd": 198791,
         "in_plan_usd": 0,
-        "outside_plan_usd": 46666,
+        "outside_plan_usd": 198791,
         "health_cluster_usd": 0,
         "cerf_usd": 0,
         "cbpf_usd": 0,
         "cerf_grants": [],
         "donors": [
           {
-            "name": "Japan, Government of",
-            "usd": 46666
+            "name": "European Commission's Humanitarian Aid and Civil Protection Department",
+            "usd": 198791
           }
         ],
-        "fts_total_usd": 46666,
-        "previous_year_total_usd": 537740
+        "fts_total_usd": 198791,
+        "previous_year_total_usd": 973305
+      },
+      "COM": {
+        "total_usd": 0,
+        "flows": 0,
+        "paid_usd": 0,
+        "commitment_usd": 0,
+        "in_plan_usd": 0,
+        "outside_plan_usd": 0,
+        "health_cluster_usd": 0,
+        "cerf_usd": 0,
+        "cbpf_usd": 0,
+        "cerf_grants": [],
+        "donors": [],
+        "fts_total_usd": 0,
+        "previous_year_total_usd": 1077
+      },
+      "COG": {
+        "total_usd": 0,
+        "flows": 0,
+        "paid_usd": 0,
+        "commitment_usd": 0,
+        "in_plan_usd": 0,
+        "outside_plan_usd": 0,
+        "health_cluster_usd": 0,
+        "cerf_usd": 0,
+        "cbpf_usd": 0,
+        "cerf_grants": [],
+        "donors": [],
+        "fts_total_usd": 0,
+        "previous_year_total_usd": 46666
       },
       "GNB": {
         "total_usd": 0,
@@ -3571,107 +2738,49 @@
         "previous_year_total_usd": 0
       },
       "STP": {
-        "total_usd": 887833,
-        "flows": 2,
-        "paid_usd": 887833,
+        "total_usd": 0,
+        "flows": 0,
+        "paid_usd": 0,
         "commitment_usd": 0,
         "in_plan_usd": 0,
-        "outside_plan_usd": 887833,
+        "outside_plan_usd": 0,
         "health_cluster_usd": 0,
         "cerf_usd": 0,
         "cbpf_usd": 0,
         "cerf_grants": [],
-        "donors": [
-          {
-            "name": "Not specified",
-            "usd": 674500
-          },
-          {
-            "name": "Japan, Government of",
-            "usd": 213333
-          }
-        ],
-        "fts_total_usd": 887833,
-        "previous_year_total_usd": 0
+        "donors": [],
+        "fts_total_usd": 0,
+        "previous_year_total_usd": 887833
       },
       "SDN": {
-        "total_usd": 8915683,
-        "flows": 6,
-        "paid_usd": 7111172,
-        "commitment_usd": 1804511,
-        "in_plan_usd": 8915683,
+        "total_usd": 0,
+        "flows": 0,
+        "paid_usd": 0,
+        "commitment_usd": 0,
+        "in_plan_usd": 0,
         "outside_plan_usd": 0,
-        "health_cluster_usd": 8915683,
+        "health_cluster_usd": 0,
         "cerf_usd": 0,
         "cbpf_usd": 0,
         "cerf_grants": [],
-        "donors": [
-          {
-            "name": "European Commission's Humanitarian Aid and Civil Protection Department",
-            "usd": 5767013
-          },
-          {
-            "name": "Germany, Government of",
-            "usd": 1804511
-          },
-          {
-            "name": "Italy, Government of",
-            "usd": 1107493
-          },
-          {
-            "name": "United Nations Interim Security Force for Abyei",
-            "usd": 150000
-          },
-          {
-            "name": "Japan, Government of",
-            "usd": 86666
-          }
-        ],
-        "fts_total_usd": 8915683,
-        "previous_year_total_usd": 24430563
+        "donors": [],
+        "fts_total_usd": 0,
+        "previous_year_total_usd": 8915683
       },
       "SOM": {
-        "total_usd": 3106571,
-        "flows": 3,
-        "paid_usd": 3106571,
+        "total_usd": 0,
+        "flows": 0,
+        "paid_usd": 0,
         "commitment_usd": 0,
-        "in_plan_usd": 3106571,
+        "in_plan_usd": 0,
         "outside_plan_usd": 0,
-        "health_cluster_usd": 3106571,
-        "cerf_usd": 2999905,
+        "health_cluster_usd": 0,
+        "cerf_usd": 0,
         "cbpf_usd": 0,
-        "cerf_grants": [
-          {
-            "code": "CERF-SOM-26-RR-WHO-41863",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: Somalia Sep 2026 (Anticipatory Action - Floods)",
-            "title": "Sustaining life-saving health services and strengthening disease surveillance  and containment of epidemic-prone diseases in flood-exposed districts of Somalia",
-            "emergency": "Climate / natural disaster - Flood",
-            "date": "2026-10-22",
-            "usd": 999949
-          },
-          {
-            "code": "CERF-SOM-26-RR-WHO-39878",
-            "window": "Rapid Response",
-            "allocation": "CERF Rapid Response: Somalia 2026 (Famine risk)",
-            "title": "Integrated lifesaving health, nutrition and outbreak response services for crisis-affected and displaced populations in Daynile, Kahda, Dinsoor, Buur Hakaba, Bossaso and Caluula districts, Somalia",
-            "emergency": "Climate / natural disaster - Drought",
-            "date": "2026-07-27",
-            "usd": 1999956
-          }
-        ],
-        "donors": [
-          {
-            "name": "Central Emergency Response Fund",
-            "usd": 2999905
-          },
-          {
-            "name": "Japan, Government of",
-            "usd": 106666
-          }
-        ],
-        "fts_total_usd": 3106571,
-        "previous_year_total_usd": 4899901
+        "cerf_grants": [],
+        "donors": [],
+        "fts_total_usd": 0,
+        "previous_year_total_usd": 3106571
       }
     }
   }
